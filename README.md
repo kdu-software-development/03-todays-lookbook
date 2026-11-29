@@ -4,7 +4,7 @@
 
 ## 시연
 
-[오늘의 룩북 시연 사이트 열기](https://todays-lookbook.onrender.com/)
+[오늘의 룩북 시연 사이트 열기](https://kdu-todays-lookbook.onrender.com/)
 
 1. 홈에서 **내 스타일 찾기**를 엽니다.
 2. 사진 사용 여부를 선택하고 착용 계절과 스타일 조건을 입력합니다.
@@ -25,3 +25,4 @@
 | [render.yaml](render.yaml) | Render 무료 시연 서비스 설정 |
 
 무료 시연 서버의 계정과 저장 룩은 서버 재시작 시 초기화될 수 있습니다.
+
