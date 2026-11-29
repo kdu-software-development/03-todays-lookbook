@@ -225,6 +225,10 @@ def recommendations():
         result, status = dispatch(conditions, identity()['owner'], request_key, engine)
         return jsonify(result), status
     except DispatchError as error:
+        if 'engine' not in value and engine == 'GEMINI' and error.code == 'GEMINI_TEMPORARILY_UNAVAILABLE':
+            fallback_key = 'rule-fallback:' + hashlib.sha256(request_key.encode()).hexdigest()
+            result, status = dispatch(conditions, identity()['owner'], fallback_key, 'RULE_BASED')
+            return jsonify(result), status
         return jsonify(code=error.code, message=error.message), error.status
 
 

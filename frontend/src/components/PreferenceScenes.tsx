@@ -42,7 +42,7 @@ export default function PreferenceScenes({value,onChange,onBack,onRecommend,disa
       <header><h1 ref={title} tabIndex={-1}>{questions[scene]}</h1><p>{scene==='taste'?'내 옷장에 들이고 싶은 룩을 골라보세요. 여러 개 골라도 좋아요.':scene==='wearingSeason'?'퍼스널컬러와 별개로, 실제 입을 계절을 골라주세요.':scene==='occasion'?'선택하면 예산으로 넘어가요.':'선택한 조건으로 룩북을 준비할게요.'}</p></header>
       {scene==='taste'?<>
         <CatalogPreferences value={value} onChange={next=>{if(!inFlight.current)onChange(next)}} hideBudget/>
-        <details className="question-extra"><summary>추천받을 의류 범위·스타일 설정</summary><label>추천받을 의류 범위<select value={value.reference??'unisex'} onChange={e=>onChange({...value,reference:e.target.value as Preferences['reference']})}><option value="unisex">제한 없이</option><option value="man">남성 의류</option><option value="woman">여성 의류</option></select></label><label>스타일 이름<select value={value.style} onChange={e=>onChange({...value,style:e.target.value})}><option>아직 모르겠어요</option>{styles.map(s=><option key={s}>{s}</option>)}</select></label></details>
+        <details className="question-extra"><summary>추천받을 의류 범위·스타일 설정</summary><label>스타일 이름<select value={value.style} onChange={e=>onChange({...value,style:e.target.value})}><option>아직 모르겠어요</option>{styles.map(s=><option key={s}>{s}</option>)}</select></label></details>
         <button type="button" className="primary-button question-continue" disabled={disabled||busy} onClick={()=>advance('wearingSeason')}>{busy?'선택했어요':'이 취향으로 계속'}<span aria-hidden="true">{busy?'✓':'→'}</span></button>
       </>:<>
         <div className="question-answers" role="group" aria-label={scene==='wearingSeason'?'입을 계절 선택':scene==='occasion'?'입을 상황 선택':'착장 예산 선택'}>
