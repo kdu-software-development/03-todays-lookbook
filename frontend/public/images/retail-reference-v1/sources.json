@@ -1,0 +1,71 @@
+[
+  {
+    "id": "silver-frame",
+    "source": "https://www.gentlemonster.com/kr/ko/item/S11005182/maisonmargiela-mm32202",
+    "imageSource": "https://gm-prd-resource.gentlemonster.com/catalog/product/S11005182/b2cea2fb-fbfd-4efe-937a-3e0cdb6381b1/11005182_FRONT.jpg",
+    "image": "/images/retail-reference-v1/silver-frame.jpg",
+    "sha256": "fb8d31d3191a703ed74f0e75afc52d0e09a800c201b5f5f44e9c526f5db0c910",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "gold-frame",
+    "source": "https://www.gentlemonster.com/kr/ko/item/S11005181/maisonmargiela-mm321039",
+    "imageSource": "https://gm-prd-resource.gentlemonster.com/catalog/product/S11005181/97bbda1b-9c79-4c31-a9b4-ff69811b0411/11005181_FRONT.jpg",
+    "image": "/images/retail-reference-v1/gold-frame.jpg",
+    "sha256": "c20755dd273fbd6827c72bcd2e41cb39e9f79423b64a0f72ebbfb6b715025db1",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "pebble-necklace",
+    "source": "https://www.29cm.co.kr/products/4371946",
+    "imageSource": "https://img.29cm.co.kr/item/202611/11f1de5606760ebdaa2d15f3d8b00cb1.jpg?width=600&format=webp",
+    "image": "/images/retail-reference-v1/pebble-necklace.jpg",
+    "sha256": "1fe0bb0ebc76939b602a941043c7bbe8fcfe2a54360bd2bf4e131d39f7d6eb07",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "trinity-necklace",
+    "source": "https://www.29cm.co.kr/products/3637236",
+    "imageSource": "https://img.29cm.co.kr/item/202606/11f163d2dbd30eb99090ebb26f29c6b2.jpg?width=600&format=webp",
+    "image": "/images/retail-reference-v1/trinity-necklace.jpg",
+    "sha256": "a5b1e2f66fcead8f5b2bf245e3d7ba4c8b437b1cbe5fdaf7c6aac4e50cf10aeb",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "romand-blush",
+    "source": "https://www.romand.co.kr/product/detail.html?product_no=1028",
+    "imageSource": "https://cafe24.poxo.com/ec01/romand/6aDrbsrpgztyixM+aENnH1D89vbvN874SJZ0smDxiaa/k9zGF5hClK+Cdcc6Crl70h/a8RobAiR24eeOO4zRMg==/_/web/product/big/202509/45abe39921a77fe976459a5f4f218ff2.jpg",
+    "image": "/images/retail-reference-v1/romand-blush.jpg",
+    "sha256": "e000f8fdf4a2582f3896cb80f1b6d53d44a6273e83693732a3ea3a1ac6b92833",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "romand-palette",
+    "source": "https://romand.co.kr/surl/P/1165",
+    "imageSource": "https://cafe24.poxo.com/ec01/romand/6aDrbsrpgztyixM+aENnH1D89vbvN874SJZ0smDxiaa/k9zGF5hClK+Cdcc6Crl70h/a8RobAiR24eeOO4zRMg==/_/web/product/big/202610/1d0c4f138b90e80a85018aafe5bc6782.jpg",
+    "image": "/images/retail-reference-v1/romand-palette.jpg",
+    "sha256": "2a32adc441e7b043feb71350c60f1fd2d278489518ce59a01b4cc17f7e8d7129",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product reference, attribution linked. Reproduction permission not verified; no public release or provider transmission permission assumed."
+  },
+  {
+    "id": "romand-tint",
+    "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000241210",
+    "imageSource": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024121096ko.jpg?l=ko",
+    "image": "/images/retail-reference-v1/romand-tint.jpg",
+    "sha256": "5e957166ae0f5167324f3c801822b0ce6c3f15d53054f8621acb3f6901a46b04",
+    "checkedAt": "2026-11-17",
+    "usage": "Local development product-line reference; image is not an individual shade. No public release or provider transmission permission assumed."
+  },
+  {
+    "id": "gold-bear-necklace",
+    "source": "https://www.29cm.co.kr/products/1305798",
+    "image": "https://img.29cm.co.kr/next-product/2021/11/04/643de29f08bf4883aa817f5175bdc5e6_20211104145027.jpg?format=webp&width=700",
+    "checkedAt": "2026-11-24"
+  }
+]

@@ -1,0 +1,421 @@
+{
+  "white-relaxed": [
+    "spring",
+    "autumn"
+  ],
+  "grey-knit-denim": [
+    "spring",
+    "autumn"
+  ],
+  "beige-tailored": [
+    "spring",
+    "autumn"
+  ],
+  "blue-shirt-skirt": [
+    "spring",
+    "autumn"
+  ],
+  "tee-denim": [
+    "spring",
+    "autumn"
+  ],
+  "navy-tailored": [
+    "spring",
+    "autumn"
+  ],
+  "kr-white-knit": [
+    "spring",
+    "autumn"
+  ],
+  "kr-leather-layer": [
+    "spring",
+    "autumn"
+  ],
+  "kr-black-tuxedo": [
+    "spring",
+    "autumn"
+  ],
+  "kr-ivory-blouse": [
+    "spring",
+    "autumn"
+  ],
+  "kr-blue-shirt": [
+    "spring",
+    "autumn"
+  ],
+  "kr-black-dress": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-clean": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-soft": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-casual": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-check": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-natural": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-vintage": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-1": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-3": [
+    "winter"
+  ],
+  "kr-edit-celeb-4": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-5": [
+    "winter"
+  ],
+  "kr-edit-celeb-6": [
+    "winter"
+  ],
+  "kr-edit-celeb-7": [
+    "winter"
+  ],
+  "kr-edit-celeb-8": [
+    "winter"
+  ],
+  "kr-edit-celeb-9": [
+    "winter"
+  ],
+  "kr-edit-celeb-10": [
+    "winter"
+  ],
+  "kr-edit-celeb-11": [
+    "winter"
+  ],
+  "kr-edit-celeb-12": [
+    "winter"
+  ],
+  "kr-edit-celeb-13": [
+    "winter"
+  ],
+  "kr-edit-celeb-14": [
+    "winter"
+  ],
+  "kr-edit-celeb-15": [
+    "winter"
+  ],
+  "kr-edit-celeb-16": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-17": [
+    "winter"
+  ],
+  "kr-edit-celeb-18": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-19": [
+    "winter"
+  ],
+  "kr-edit-celeb-20": [
+    "winter"
+  ],
+  "kr-edit-celeb-21": [
+    "winter"
+  ],
+  "kr-edit-celeb-22": [
+    "winter"
+  ],
+  "kr-edit-celeb-23": [
+    "winter"
+  ],
+  "kr-edit-celeb-24": [
+    "winter"
+  ],
+  "kr-edit-celeb-25": [
+    "winter"
+  ],
+  "kr-edit-celeb-26": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-27": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-28": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-29": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-30": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-32": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-33": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-35": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-36": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-37": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-38": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-39": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-40": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-43": [
+    "winter"
+  ],
+  "kr-edit-celeb-44": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-45": [
+    "winter"
+  ],
+  "kr-edit-celeb-46": [
+    "winter"
+  ],
+  "kr-edit-celeb-47": [
+    "winter"
+  ],
+  "kr-edit-celeb-48": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-49": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-50": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-51": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-52": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-53": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-54": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-55": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-56": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-57": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-58": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-59": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-60": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-61": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-62": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-63": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-66": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-67": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-69": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-70": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-72": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-74": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-79": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-87": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-214": [
+    "winter"
+  ],
+  "kr-edit-celeb-215": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-216": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-217": [
+    "winter"
+  ],
+  "kr-edit-celeb-218": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-220": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-222": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-223": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-224": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-226": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-228": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-230": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-232": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-234": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-236": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-237": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-239": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-241": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-243": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-245": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-246": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-258": [
+    "winter"
+  ],
+  "kr-edit-celeb-265": [
+    "winter"
+  ],
+  "kr-edit-celeb-266": [
+    "winter"
+  ],
+  "kr-edit-celeb-282": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-278": [
+    "spring",
+    "summer"
+  ],
+  "kr-edit-celeb-279": [
+    "spring",
+    "autumn"
+  ],
+  "kr-edit-celeb-276": [
+    "spring",
+    "summer"
+  ]
+}

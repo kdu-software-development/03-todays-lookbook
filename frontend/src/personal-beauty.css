@@ -1,0 +1,61 @@
+/* Personal recommendations: product imagery, compact choices, progressive detail. */
+.personal-beauty{padding:32px!important;background:#101113;border:1px solid #292a2e;border-radius:16px}
+.personal-beauty .personal-beauty-heading>span{font-size:11px;letter-spacing:.13em;color:#a3a3a8}
+.personal-beauty .personal-beauty-heading h3{font-size:clamp(25px,2.5vw,34px);line-height:1.35;letter-spacing:-.04em;margin:14px 0 10px}
+.personal-beauty .personal-beauty-heading p{font-size:14px;line-height:1.7;color:#a8a8ae;margin:0}
+.personal-beauty summary{cursor:pointer;list-style:none}
+.personal-beauty summary::-webkit-details-marker{display:none}
+.personal-beauty summary>span{float:right;color:#a9a9b0}
+.beauty-analysis-detail{margin:20px 0 28px;border-top:1px solid #2b2c30;border-bottom:1px solid #2b2c30;padding:14px 0;font-size:13px;color:#bcbcc2}
+.beauty-analysis-detail p,.beauty-advice-detail p{font-size:14px;line-height:1.8;color:#b9b9bf;margin:14px 0}
+.beauty-analysis-detail small{font-size:12px;color:#8d8d94;line-height:1.7}
+.personal-beauty .personal-suggestion-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:0;align-items:start}
+.personal-beauty .personal-suggestion-grid>.beauty-visual-card{padding:0;border:0;border-radius:12px;background:#17181b;overflow:hidden;min-width:0}
+.beauty-visual-stage{position:relative;height:270px;overflow:hidden;background:#f7f7f7;display:flex;align-items:center;justify-content:center}
+.beauty-visual-stage>img{width:100%;height:100%;object-fit:contain;display:block}
+.beauty-visual-stage:not(.hair-stage):not(.frame-stage)>img{object-fit:contain}
+.beauty-visual-stage.hair-stage>img:first-child{position:absolute;width:520%;height:auto;max-width:none;left:-221%;top:-84%;object-fit:initial}
+.beauty-visual-stage.hair-stage{background:#eae8e4}
+.beauty-visual-stage.hair-stage>img.hair-package{position:absolute;bottom:14px;right:14px;width:72px;height:90px;top:auto;left:auto;object-fit:cover;border-radius:5px;box-shadow:0 2px 14px #0002;background:white}
+.beauty-visual-stage.frame-stage>img{width:190%;height:190%;max-width:none;object-fit:contain;flex-shrink:0}
+.beauty-selected-mark{position:absolute;top:14px;left:14px;background:#202126;color:white;font-size:11px;padding:7px 10px;border-radius:20px}
+.beauty-media-switch{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border:1px solid #ddd;background:#fffffff0;border-radius:24px}
+.beauty-media-switch button{border:0;background:transparent;color:#68686c;font-size:12px;padding:6px 15px;border-radius:20px;cursor:pointer}
+.beauty-media-switch button[aria-pressed=true]{background:#202126;color:white}
+.beauty-visual-copy{padding:22px}
+.personal-beauty .beauty-visual-copy .beauty-reference-label{margin:0 0 9px;color:#96969e;font-size:11px;line-height:1.4}
+.personal-beauty .beauty-visual-copy h4{margin:0 0 14px;font-size:22px;line-height:1.4;letter-spacing:-.025em;font-weight:600}
+.beauty-color-line{display:flex;align-items:center;gap:9px;color:#d4d4da;font-size:13px;min-height:22px}
+.beauty-color-line i{height:18px;width:18px;border-radius:50%;border:1px solid #ffffff40;flex-shrink:0}
+.beauty-source{display:block;font-size:12px;color:#b8b8bf;margin:12px 0 8px;text-underline-offset:4px}
+.personal-beauty .beauty-family-note{display:block;color:#85858d;font-size:11px;line-height:1.65;min-height:36px}
+.beauty-advice-detail{margin:18px 0;border-top:1px solid #33343a;border-bottom:1px solid #33343a;padding:15px 0;font-size:13px;color:#ceced4}
+.beauty-pick{width:100%;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:#eeedf0;color:#222328;border:1px solid transparent;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer}
+.beauty-pick[aria-pressed=true]{background:#24252b;border-color:#62626e;color:#f4f4f6}
+.beauty-part-tabs{display:flex;border-bottom:1px solid #33343a;margin-bottom:24px;gap:26px}
+.beauty-part-tabs button{background:none;color:#898991;border:0;border-bottom:2px solid transparent;padding:0 7px 14px;font-size:16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.beauty-part-tabs button[aria-pressed=true]{color:#f5f5f7;border-bottom-color:#f5f5f7}
+.beauty-part-tabs i{width:5px;height:5px;border-radius:50%;background:#d6c3b8}
+.beauty-refresh{border-top:1px solid #33343a;margin-top:28px;padding-top:20px;font-size:13px;color:#a7a7af}
+.personal-beauty .personal-request{border:0;margin:0;padding-top:18px}
+.personal-beauty .personal-request p{font-size:13px;line-height:1.8;max-width:75ch}
+.personal-beauty .personal-request label{font-size:13px;display:flex;align-items:center;gap:10px;margin:14px 0}
+.personal-beauty .personal-request .primary-button{font-size:14px;min-height:44px}
+.beauty-color-study{height:100%;width:100%;display:flex;flex-direction:column;justify-content:end;padding:28px;color:#fff;text-shadow:0 1px 6px #0005;background-image:radial-gradient(ellipse at 30% 20%,#ffffff55,transparent 65%)}
+.beauty-color-study span{font-size:12px;margin-bottom:10px}.beauty-color-study strong{font-size:25px}
+@media(max-width:700px){.personal-beauty{padding:20px!important}.personal-beauty .personal-suggestion-grid{grid-template-columns:1fr;gap:20px}.beauty-visual-stage{height:280px}.beauty-visual-copy{padding:20px}}
+@media(prefers-reduced-motion:no-preference){.beauty-pick,.beauty-media-switch button{transition:background-color .18s ease,color .18s ease}}
+
+.beauty-visual-stage.hair-stage>img:first-child{width:1000%;left:-485%;top:0;transform:translateY(-14%)}
+
+.beauty-visual-stage.hair-stage{height:200px}.beauty-visual-stage.hair-stage>img:first-child{transform:translateY(-15.2%)}
+
+.personal-beauty .beauty-family-note{font-size:12px;min-height:40px}.personal-beauty .beauty-visual-copy .beauty-reference-label{font-size:12px}.personal-beauty .personal-suggestion-grid{align-items:stretch}.beauty-visual-card{display:flex;flex-direction:column}.beauty-visual-copy{display:flex;flex-direction:column;flex:1}.beauty-advice-detail{margin-top:auto;padding-top:16px}.beauty-family-note{margin-bottom:18px}
+
+.beauty-visual-stage.frame-stage:not(.retail-frame-stage)>img{width:100%;height:100%}
+
+.beauty-visual-stage.hair-stage{height:270px;background:#fff}.beauty-visual-stage.hair-stage>img:first-child{position:static;width:125%;height:125%;left:auto;top:auto;transform:none;object-fit:contain;flex-shrink:0}
+
+.beauty-match-swatch{display:inline-block;width:24px;height:24px;border-radius:50%;border:1px solid #ffffff40;vertical-align:middle;margin-right:10px;flex-shrink:0}.beauty-match-reason{font-size:14px;line-height:1.7;color:#bcc3ca;min-height:4.8em}.beauty-recommendation-copy{display:flex;flex-direction:column}.beauty-recommendation-copy footer{margin-top:auto}
+
+.beauty-product-modes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.beauty-product-modes button,.beauty-alternatives{border:1px solid #ffffff30;border-radius:24px;padding:10px 18px;color:inherit;background:transparent}.beauty-product-modes button[aria-pressed="true"]{background:#ececf0;color:#181a1e}.beauty-alternatives{margin-top:20px}

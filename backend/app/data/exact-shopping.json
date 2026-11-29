@@ -1,0 +1,4920 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "giordano-05376923",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] CLOUD PUFF 후드 덕다운 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=52E5CF097AA74733DF212CF5194EE147&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-5-top"
+      ],
+      "amount": 146200,
+      "regularAmount": 188000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376923",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=52E5CF097AA74733DF212CF5194EE147&ctype=1&ctype=1002",
+      "colorOptions": [
+        "04 블랙",
+        "01 라이트베이지",
+        "02 다크올리브",
+        "03 브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-5-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-5-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/22/4a8534909043d48af110f8c7490ca696.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=52E5CF097AA74733DF212CF5194EE147&ctype=1&ctype=1002",
+          "sku": "05376923",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376922",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] CLOUD PUFF 오버핏 후드 숏 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=A21FEC77B00CAE629FF7E0DF7F9189F1&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-6-top"
+      ],
+      "amount": 115100,
+      "regularAmount": 148000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376922",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A21FEC77B00CAE629FF7E0DF7F9189F1&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 그레이시퍼플",
+        "01 베이지",
+        "03 딥차콜"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-6-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-6-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/20/11a15db65772fb9b5e3dd6a8f46bb879.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A21FEC77B00CAE629FF7E0DF7F9189F1&ctype=1&ctype=1002",
+          "sku": "05376922",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076930",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD PUFF 목넥 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=182FC6BA07BB5E6F8A3A2F2193BCB991&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-7-top"
+      ],
+      "amount": 91800,
+      "regularAmount": 118000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076930",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=182FC6BA07BB5E6F8A3A2F2193BCB991&ctype=1&ctype=1001",
+      "colorOptions": [
+        "04 블랙",
+        "01 라이트카키",
+        "02 올리브",
+        "03 차콜"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-7-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-7-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/21/faac171a2ac1618703966aa82b874b56.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=182FC6BA07BB5E6F8A3A2F2193BCB991&ctype=1&ctype=1001",
+          "sku": "01076930",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01075926",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD PUFF 목넥 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=021A2CF35998F9069D546CC65DE78D4F&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-8-top"
+      ],
+      "amount": 77600,
+      "regularAmount": 99800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01075926",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=021A2CF35998F9069D546CC65DE78D4F&ctype=1&ctype=1001",
+      "colorOptions": [
+        "11 그레이",
+        "01 블랙",
+        "02 슬레이트",
+        "03 블루",
+        "04 스톤",
+        "05 탄",
+        "12 브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-8-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-8-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/4bf65aef1327eb388bb9df7422845a6a.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=021A2CF35998F9069D546CC65DE78D4F&ctype=1&ctype=1001",
+          "sku": "01075926",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05375908",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] CLOUD LIGHT 경량 패딩 자켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=538883045C90D71099E2667C666ADD28&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-9-top",
+        "kr-edit-celeb-47-top"
+      ],
+      "amount": 53100,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05375908",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=538883045C90D71099E2667C666ADD28&ctype=1&ctype=1002",
+      "colorOptions": [
+        "11 아이보리",
+        "12 브라운",
+        "01 더스트핑크하이글로시",
+        "02 화이트",
+        "03 라이트베이지",
+        "04 세이지하이글로시",
+        "05 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-47-top": "아이보리"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-47-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/27/788040e0013f1dccd3923c26438a8789.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=BB0DCE758B52E253524C2C71736E04DC&opt_no=1&ino=42134&product_cut=&custom_head_img_gio=",
+          "sku": "05375908",
+          "color": "11 아이보리",
+          "x": 74.8,
+          "y": 40.69
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-9-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-9-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/11/8e3b5a14cfe8be24da761ec2f657f9f1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=538883045C90D71099E2667C666ADD28&ctype=1&ctype=1002",
+          "sku": "05375908",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-47-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-47-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/11/8e3b5a14cfe8be24da761ec2f657f9f1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=538883045C90D71099E2667C666ADD28&ctype=1&ctype=1002",
+          "sku": "05375908",
+          "color": "아이보리",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05375920",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] CLOUD PUFF 베이직 숏 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E5E8849DDBECBF9269D63ED3EC3A2712&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-10-top"
+      ],
+      "amount": 62000,
+      "regularAmount": 79800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05375920",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E5E8849DDBECBF9269D63ED3EC3A2712&ctype=1&ctype=1002",
+      "colorOptions": [
+        "12 블랙 립스탑",
+        "11 브라운 립스탑",
+        "01 아이보리",
+        "02 베이지",
+        "03 딥블루",
+        "04 체리래커",
+        "05 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-10-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-10-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/22/c65e623ef1f16e133add8a65e7be23f6.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E5E8849DDBECBF9269D63ED3EC3A2712&ctype=1&ctype=1002",
+          "sku": "05375920",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076931",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD PUFF 스웨이드 목넥 푸퍼 패딩",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=C58259095FA345BFFF7ADA1B1642BAEB&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-11-top"
+      ],
+      "amount": 158200,
+      "regularAmount": 178000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076931",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C58259095FA345BFFF7ADA1B1642BAEB&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 카멜",
+        "01 다크브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-11-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-11-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/13/64d004b97425ff7b1eb760f3abd8c923.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C58259095FA345BFFF7ADA1B1642BAEB&ctype=1&ctype=1001",
+          "sku": "01076931",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05375913",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] CLOUD LIGHT 경량 패딩 자켓 (2-WAY)",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=C58301387E3A13ED070CE9B620B25D60&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-12-top"
+      ],
+      "amount": 53100,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05375913",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C58301387E3A13ED070CE9B620B25D60&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 스톤화이트",
+        "01 체리래커",
+        "03 라이트베이지",
+        "04 블랙",
+        "10 골든브라운+올리브카키"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-12-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-12-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/c921b5a308db1fb02df3f51d9f37d763.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C58301387E3A13ED070CE9B620B25D60&ctype=1&ctype=1002",
+          "sku": "05375913",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376911",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] CLOUD LIGHT 후드 패딩 자켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=7DAD8D7737AFDF0F7590590F78ACF67B&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-13-top"
+      ],
+      "amount": 88700,
+      "regularAmount": 99800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376911",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7DAD8D7737AFDF0F7590590F78ACF67B&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 아이보리",
+        "02 베이지",
+        "03 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-13-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-13-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/15/920963bad09a24c5e949ac787504f94f.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7DAD8D7737AFDF0F7590590F78ACF67B&ctype=1&ctype=1002",
+          "sku": "05376911",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076920",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD LIGHT 목넥 경량 패딩 (중경량)",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=338C6DFACE8162B772FD140C84E504E9&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-14-top"
+      ],
+      "amount": 91800,
+      "regularAmount": 118000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076920",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=338C6DFACE8162B772FD140C84E504E9&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 아미그린",
+        "02 라이트카키",
+        "03 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-14-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-14-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/17/901e60d91a4587a62e7004a51844b954.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=338C6DFACE8162B772FD140C84E504E9&ctype=1&ctype=1001",
+          "sku": "01076920",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076921",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD LIGHT 후드 경량 패딩 (중경량)",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=C110356C73E2BEBDB849594FB80AF645&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-15-top"
+      ],
+      "amount": 122700,
+      "regularAmount": 138000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076921",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C110356C73E2BEBDB849594FB80AF645&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 그레이",
+        "02 차콜",
+        "03 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-15-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-15-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/16/7a3b90f90fff6545b1bff8f722bc21c1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=C110356C73E2BEBDB849594FB80AF645&ctype=1&ctype=1001",
+          "sku": "01076921",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01075923",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울캐시미어 발마칸 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=7158CDF5A33335BEE6C330F1B470DFF0&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-19-top"
+      ],
+      "amount": 193800,
+      "regularAmount": 218000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01075923",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7158CDF5A33335BEE6C330F1B470DFF0&ctype=1&ctype=1001",
+      "colorOptions": [
+        "03 토프",
+        "01 다크네이비",
+        "02 다크올리브"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-19-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-19-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202510/22/73ee57a94adb7ebc67f228cee76a3479.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7158CDF5A33335BEE6C330F1B470DFF0&ctype=1&ctype=1001",
+          "sku": "01075923",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01075921",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울캐시미어 싱글 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=6DF9168027AF4CED3AC509F243C19FC7&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-20-top"
+      ],
+      "amount": 149300,
+      "regularAmount": 168000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01075921",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=6DF9168027AF4CED3AC509F243C19FC7&ctype=1&ctype=1001",
+      "colorOptions": [
+        "03 웜그레이",
+        "01 블랙",
+        "02 차콜",
+        "04 카멜"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-20-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-20-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202509/04/ec8d9a1ded27395ab8f03d319851c9f1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=6DF9168027AF4CED3AC509F243C19FC7&ctype=1&ctype=1001",
+          "sku": "01075921",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076922",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울캐시미어 피크드 라펠 더블 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=518ED5DE673651FC7594A955C34422A8&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-21-top"
+      ],
+      "amount": 220400,
+      "regularAmount": 248000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076922",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=518ED5DE673651FC7594A955C34422A8&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 카멜",
+        "02 그레이트윌"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-21-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-21-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/01/3717d586563ad8f48563167d447950ee.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=518ED5DE673651FC7594A955C34422A8&ctype=1&ctype=1001",
+          "sku": "01076922",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076915",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울캐시미어 싱글 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=75EB6DC97A561AED193DB16FD0A891F3&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-22-top"
+      ],
+      "amount": 167100,
+      "regularAmount": 188000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076915",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=75EB6DC97A561AED193DB16FD0A891F3&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 블랙",
+        "02 차콜",
+        "03 토프"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-22-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-22-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/02/eab0ca25d2229e0abeb6bbc5cdce372d.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=75EB6DC97A561AED193DB16FD0A891F3&ctype=1&ctype=1001",
+          "sku": "01076915",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376918",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 울캐시 발마칸 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=F39D49D6D1636978B5315DFD8CDCECC6&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-23-top"
+      ],
+      "amount": 202700,
+      "regularAmount": 228000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376918",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=F39D49D6D1636978B5315DFD8CDCECC6&ctype=1&ctype=1002",
+      "colorOptions": [
+        "03 다크브라운",
+        "01 베이지헤링본",
+        "02 그레이헤링본"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-23-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-23-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/23/8257898eb0806eac0c8f4d46c463f8ff.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=F39D49D6D1636978B5315DFD8CDCECC6&ctype=1&ctype=1002",
+          "sku": "05376918",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376942",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 숏 무스탕 자켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=D2D195657240F493374E95E2B75CC8CF&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-24-top"
+      ],
+      "amount": 193800,
+      "regularAmount": 218000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376942",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D2D195657240F493374E95E2B75CC8CF&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 라이트베이지(레더)",
+        "02 다크브라운(스웨이드)",
+        "03 블랙(스웨이드)"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-24-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-24-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/05/fc3a4621ac08242bc16356fba76b1c4f.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D2D195657240F493374E95E2B75CC8CF&ctype=1&ctype=1002",
+          "sku": "05376942",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076925",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 페이크퍼 무스탕 블루종 자켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=9B13FABFA703D2EAB40FEA4538546076&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-25-top"
+      ],
+      "amount": 220400,
+      "regularAmount": 248000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01076925",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=9B13FABFA703D2EAB40FEA4538546076&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-25-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-25-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/23/95a260b6419727969097389365e80a9b.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=9B13FABFA703D2EAB40FEA4538546076&ctype=1&ctype=1001",
+          "sku": "01076925",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356945",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 울혼방 케이블 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=3E4F6DEA564F9B7F87C72C07FD3F761E&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-26-top"
+      ],
+      "amount": 35300,
+      "regularAmount": 39800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356945",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=3E4F6DEA564F9B7F87C72C07FD3F761E&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 레드브라운",
+        "02 헤이즐베이지",
+        "03 소프트그레이",
+        "04 틸그린",
+        "05 뮤트퍼플"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-26-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-26-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/63639684aa0335c17f14f14f95b4f68e.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=3E4F6DEA564F9B7F87C72C07FD3F761E&ctype=1&ctype=1002",
+          "sku": "05356945",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356941",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 캐시미어혼방 브이넥 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=FE909A88E0CF1F8A693A3F25476F208E&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-28-top"
+      ],
+      "amount": 49800,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356941",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FE909A88E0CF1F8A693A3F25476F208E&ctype=1&ctype=1002",
+      "colorOptions": [
+        "03 다크브라운",
+        "01 소프트그레이",
+        "02 포레스트그린",
+        "04 딥퍼플",
+        "05 레드",
+        "06 와인"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-28-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-28-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/17/21cf6ea6dc684b2d029f0faabde6c76e.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FE909A88E0CF1F8A693A3F25476F208E&ctype=1&ctype=1002",
+          "sku": "05356941",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026991",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 후리스 목넥 하프집업 배색 풀오버",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=8983F84B1D5D146DA483B3145468E83A&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-29-top"
+      ],
+      "amount": 44200,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01026991",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=8983F84B1D5D146DA483B3145468E83A&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 네이비",
+        "01 아이보리",
+        "03 버건디",
+        "04 카키브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-29-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-29-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/16/9888de1a62617d3dc9c57f61bc841e05.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=8983F84B1D5D146DA483B3145468E83A&ctype=1&ctype=1001",
+          "sku": "01026991",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01045902",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 옥스포드 셔츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=81AE7ED33D25DD9A112C5C061B039E95&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-36-top"
+      ],
+      "amount": 35300,
+      "regularAmount": 39800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01045902",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=81AE7ED33D25DD9A112C5C061B039E95&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 머드",
+        "01 블랙",
+        "03 토프그레이",
+        "04 크림슨",
+        "05 마젠타",
+        "06 화이트",
+        "07 스톤베이지",
+        "08 라이트블루",
+        "09 블루",
+        "10 네이비STR",
+        "11 네이비",
+        "12 바이올렛",
+        "13 다크그린",
+        "14 라이트그린",
+        "15 다크올리브",
+        "16 브리티쉬카키",
+        "17 팀버",
+        "27 카키STR"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-36-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-36-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/08/bb742c659f30127afb760cc5ca0f8d2a.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=81AE7ED33D25DD9A112C5C061B039E95&ctype=1&ctype=1001",
+          "sku": "01045902",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01056902",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울혼방 브이넥 긴팔 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=2EAB53C41A3EC1922BA6E35907A2311D&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-37-top"
+      ],
+      "amount": 53100,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01056902",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2EAB53C41A3EC1922BA6E35907A2311D&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 라이트카멜",
+        "01 다크네이비"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-37-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-37-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/23/08c137e3ed3a76eeb1bc22c51ad9e6db.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2EAB53C41A3EC1922BA6E35907A2311D&ctype=1&ctype=1001",
+          "sku": "01056902",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05346911",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 플란넬 체크 셔츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=B473D51FB43EC64EE796AC82071FDDEE&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-38-top"
+      ],
+      "amount": 44200,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05346911",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=B473D51FB43EC64EE796AC82071FDDEE&ctype=1&ctype=1002",
+      "colorOptions": [
+        "03 핑크+크림체크",
+        "01 그레이+브라운체크",
+        "02 아이보리+브라운체크",
+        "04 레드+그레이체크",
+        "05 그린+그레이체크",
+        "06 블랙+아이보리체크"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-38-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-38-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/16/f4bfca7171e0684c66f35d5dd6c19724.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=B473D51FB43EC64EE796AC82071FDDEE&ctype=1&ctype=1002",
+          "sku": "05346911",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01045910",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 플란넬 체크 셔츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=D814795FF1B4A7B0ABE8DD0A591F1091&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-39-top",
+        "kr-edit-celeb-16-bottom",
+        "kr-edit-celeb-48-sku-01045910"
+      ],
+      "amount": 44200,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01045910",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D814795FF1B4A7B0ABE8DD0A591F1091&ctype=1&ctype=1001",
+      "colorOptions": [
+        "25 그린+블랙체크",
+        "22 레드체크2",
+        "01 크림+그레이체크",
+        "11 옐로우체크",
+        "02 다크바이올렛체크",
+        "03 그레이체크",
+        "04 크림체크",
+        "05 브라운체크",
+        "06 레드+블루체크",
+        "07 레드체크",
+        "08 핑크체크",
+        "09 브라운+핑크체크",
+        "10 어텀체크",
+        "12 옐로우+네이비체크",
+        "13 그린체크",
+        "14 터콰이즈체크",
+        "15 블루체크",
+        "16 네이비체크",
+        "17 다크블루체크",
+        "21 레드+그레이체크",
+        "23 오렌지체크",
+        "24 옐로우+그레이체크",
+        "26 에버그린체크",
+        "27 블루체크2",
+        "28 블랙+블루체크",
+        "29 블랙+브라운체크",
+        "30 블랙체크"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-16-bottom": "크림+그레이체크",
+        "kr-edit-celeb-48-sku-01045910": "그린+블랙체크"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-16-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202509/19/17edf62b4cbe254313b202c3470f673f.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=2C84FE916D841B2AC68443FAD0CADC20&opt_no=1&ino=40438&product_cut=&custom_head_img_gio=",
+          "sku": "01045910",
+          "color": "01 크림+그레이체크",
+          "x": 78.6,
+          "y": 60.72
+        },
+        "kr-edit-celeb-48-sku-01045910": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/30/6c842430d05cf6cbc9141e434364d15b.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=E04080CC5A6F342A75E1A9916E1A4FF3&opt_no=1&ino=46477&product_cut=&custom_head_img_gio=",
+          "sku": "01045910",
+          "color": "25 그린+블랙체크",
+          "x": 56.2,
+          "y": 49.61
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-39-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-39-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/01/d0d58773f9c3c973be1f93f2dcf80486.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D814795FF1B4A7B0ABE8DD0A591F1091&ctype=1&ctype=1001",
+          "sku": "01045910",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-16-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-16-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202601/30/e262c0a30b3520c1fdf2c23ea49c3383.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D814795FF1B4A7B0ABE8DD0A591F1091&ctype=1&ctype=1001",
+          "sku": "01045910",
+          "color": "크림+그레이체크",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-48-sku-01045910": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-48-sku-01045910.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/01/d0d58773f9c3c973be1f93f2dcf80486.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D814795FF1B4A7B0ABE8DD0A591F1091&ctype=1&ctype=1001",
+          "sku": "01045910",
+          "color": "그린+블랙체크",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116931",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 스트레이트 코듀로이 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=816D0081F49E7825233C028FAE0EF727&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-40-bottom"
+      ],
+      "amount": 33000,
+      "regularAmount": 54800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01116931",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=816D0081F49E7825233C028FAE0EF727&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 듄카키",
+        "01 스톤",
+        "03 브라운",
+        "04 다크올리브",
+        "05 다크네이비",
+        "06 더스티블루"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-40-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-40-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/23/a218c03110fb9e73921059c805321eaa.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=816D0081F49E7825233C028FAE0EF727&ctype=1&ctype=1001",
+          "sku": "01116931",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01115935",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 와이드 본딩 기모 밴딩 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E8B0CAC3E34A5F047E101E51D6703A56&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-43-bottom"
+      ],
+      "amount": 50300,
+      "regularAmount": 64800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01115935",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E8B0CAC3E34A5F047E101E51D6703A56&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 블랙",
+        "02 콜그레이",
+        "03 토프"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-43-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-43-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202510/22/223988568c48e01dee78d7b97ba5fb15.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E8B0CAC3E34A5F047E101E51D6703A56&ctype=1&ctype=1001",
+          "sku": "01115935",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416963",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 와이드 코듀로이 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=3DB0DCC15F6D3F4B8767276019E42155&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-44-bottom"
+      ],
+      "amount": 33000,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416963",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=3DB0DCC15F6D3F4B8767276019E42155&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 아이보리",
+        "02 카키그린",
+        "03 베이지",
+        "04 딥브라운",
+        "05 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-44-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-44-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/25/dd7753874cb49514b047d8c5b13eacbc.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=3DB0DCC15F6D3F4B8767276019E42155&ctype=1&ctype=1002",
+          "sku": "05416963",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416582",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 모달 부츠컷 마시멜로 밴딩팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=A735AF4971CFC7C1E31BC3CBE493485D&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-46-bottom"
+      ],
+      "amount": 44200,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416582",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A735AF4971CFC7C1E31BC3CBE493485D&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 블랙",
+        "01 모카브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-46-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-46-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/08/6035d147c6d803730173705b5024c24c.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A735AF4971CFC7C1E31BC3CBE493485D&ctype=1&ctype=1002",
+          "sku": "05416582",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116934",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 기모 카고 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E04080CC5A6F342A75E1A9916E1A4FF3&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-48-bottom",
+        "kr-edit-celeb-8-bottom"
+      ],
+      "amount": 62000,
+      "regularAmount": 69800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01116934",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E04080CC5A6F342A75E1A9916E1A4FF3&ctype=1&ctype=1001",
+      "colorOptions": [
+        "02 블랙",
+        "01 올리브"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-8-bottom": "블랙"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-8-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/27/4bf65aef1327eb388bb9df7422845a6a.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=021A2CF35998F9069D546CC65DE78D4F&opt_no=1&ino=46805&product_cut=&custom_head_img_gio=",
+          "sku": "01116934",
+          "color": "02 블랙",
+          "x": 48.4,
+          "y": 79.19
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-48-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-48-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/30/6c842430d05cf6cbc9141e434364d15b.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E04080CC5A6F342A75E1A9916E1A4FF3&ctype=1&ctype=1001",
+          "sku": "01116934",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-8-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-8-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/30/6c842430d05cf6cbc9141e434364d15b.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E04080CC5A6F342A75E1A9916E1A4FF3&ctype=1&ctype=1001",
+          "sku": "01116934",
+          "color": "블랙",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116947",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 기모 스트레이트 데님 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=4AF42F2538AE50C1CA0F101C6989B4FC&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-49-bottom",
+        "kr-edit-celeb-32-sku-01116947"
+      ],
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01116947",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4AF42F2538AE50C1CA0F101C6989B4FC&ctype=1&ctype=1001",
+      "colorOptions": [
+        "03 다크워시드블루",
+        "01 미디엄워시드블루1",
+        "02 미디엄워시드블루2",
+        "04 린스"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-32-sku-01116947": "린스"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-32-sku-01116947": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/11/96daad60bde455bca97c62f63bf27588.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=27C35BD983F01B2EC89839A0DB98CF46&opt_no=1&ino=46172&product_cut=&custom_head_img_gio=",
+          "sku": "01116947",
+          "color": "04 린스",
+          "x": 61.4,
+          "y": 93.9
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-49-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-49-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/16/9971d4fd3228bfe7069761c9a02d88e3.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4AF42F2538AE50C1CA0F101C6989B4FC&ctype=1&ctype=1001",
+          "sku": "01116947",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-32-sku-01116947": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-32-sku-01116947.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/08/e719d376cf88506e0a5ab91076d22ed4.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4AF42F2538AE50C1CA0F101C6989B4FC&ctype=1&ctype=1001",
+          "sku": "01116947",
+          "color": "린스",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05415943",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 기모 와이드 데님 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=9AF9B6B820BC062543DAC164510BEB65&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-50-bottom"
+      ],
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05415943",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=9AF9B6B820BC062543DAC164510BEB65&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 워시드딥블루",
+        "01 워시드미디움블루",
+        "03 워시드그레이",
+        "04 워시드미디움블루2"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-50-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-50-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/242e47230d700460f9867dfd8d01a7c7.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=9AF9B6B820BC062543DAC164510BEB65&ctype=1&ctype=1002",
+          "sku": "05415943",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416946",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 기모 배럴핏 데님 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=FA66117AC43C1BA332DD7F5505B827D9&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-51-bottom"
+      ],
+      "amount": 64800,
+      "regularAmount": 64800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416946",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FA66117AC43C1BA332DD7F5505B827D9&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 워시드미디엄블루",
+        "01 워시드베이지",
+        "03 브라운",
+        "04 워시드딥블루"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-51-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-51-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/37e5604f1ebc1ecebc6e8738f832b929.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FA66117AC43C1BA332DD7F5505B827D9&ctype=1&ctype=1002",
+          "sku": "05416946",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416941",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 기모 부츠컷 데님 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=BB50758B477E3643A9D7A4A643F62BAE&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-52-bottom"
+      ],
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416941",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BB50758B477E3643A9D7A4A643F62BAE&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 워시드블랙",
+        "01 워시드미디엄블루"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-52-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-52-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/07/c979c2da8727537a1d25c2e337b08aa1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BB50758B477E3643A9D7A4A643F62BAE&ctype=1&ctype=1002",
+          "sku": "05416941",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416581",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 모달 스트레이트 마시멜로 밴딩 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=0A2FCF7AF17B4C9360422E84EF5D5D68&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-53-bottom"
+      ],
+      "amount": 44200,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416581",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=0A2FCF7AF17B4C9360422E84EF5D5D68&ctype=1&ctype=1002",
+      "colorOptions": [
+        "08 블랙2",
+        "01 토프베이지",
+        "02 모카브라운",
+        "05 토프",
+        "06 차콜2",
+        "07 네이비"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-53-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-53-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/03/9460085ce2dcb222879601eac7aeb41a.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=0A2FCF7AF17B4C9360422E84EF5D5D68&ctype=1&ctype=1002",
+          "sku": "05416581",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01056921",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울혼방 하프집업 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E06EE9B718D16B4B468603E41F61F07B&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-59-top"
+      ],
+      "amount": 59800,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01056921",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E06EE9B718D16B4B468603E41F61F07B&ctype=1&ctype=1001",
+      "colorOptions": [
+        "03 오트밀",
+        "01 블랙",
+        "02 다크헤더그레이",
+        "04 딥브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-59-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-59-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/11/803ea7af21ee8f65ee3ac882f870b6e4.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E06EE9B718D16B4B468603E41F61F07B&ctype=1&ctype=1001",
+          "sku": "01056921",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416934",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 데님 스트레이트 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=1C8778EFEB3067ED40C2DEC6133B6A20&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-62-bottom",
+        "kr-edit-celeb-56-bottom"
+      ],
+      "amount": 48800,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05416934",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=1C8778EFEB3067ED40C2DEC6133B6A20&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 워시드미디엄블루",
+        "03 워시드딥블루",
+        "04 린스"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-56-bottom": "워시드미디엄블루"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-56-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202608/12/1edb58d2556dddd275ea8b9e9d78c3a1.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=98DD3A0FA2C21F96B22C2CD1BDF94B1E&opt_no=1&ino=45007&product_cut=&custom_head_img_gio=",
+          "sku": "05416934",
+          "color": "02 워시드미디엄블루",
+          "x": 72.8,
+          "y": 87.17
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-62-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-62-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/04/103038510410dfeb8ad08b2c9ef7adb5.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=1C8778EFEB3067ED40C2DEC6133B6A20&ctype=1&ctype=1002",
+          "sku": "05416934",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-56-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-56-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/04/103038510410dfeb8ad08b2c9ef7adb5.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=1C8778EFEB3067ED40C2DEC6133B6A20&ctype=1&ctype=1002",
+          "sku": "05416934",
+          "color": "워시드미디엄블루",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01056930",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 메리노울 크루넥 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=4E48E11186CA9F89E7FA695189250C26&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-66-top",
+        "kr-edit-celeb-21-sku-01056930",
+        "kr-edit-celeb-32-sku-01056930"
+      ],
+      "amount": 69800,
+      "regularAmount": 69800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01056930",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4E48E11186CA9F89E7FA695189250C26&ctype=1&ctype=1001",
+      "colorOptions": [
+        "06 다크네이비",
+        "01 에스프레소",
+        "02 토바코브라운",
+        "03 올리브",
+        "04 아미그린",
+        "05 다크그린",
+        "07 블랙",
+        "08 미드헤더그레이",
+        "09 헤더오프화이트",
+        "10 헤더오트",
+        "11 클래식레드",
+        "12 크림슨",
+        "14 오커",
+        "15 소프트옐로우",
+        "16 에메랄드블루",
+        "17 다크틸블루",
+        "19 퍼플"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-21-sku-01056930": "크림슨",
+        "kr-edit-celeb-32-sku-01056930": "클래식레드"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-21-sku-01056930": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/01/3717d586563ad8f48563167d447950ee.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=518ED5DE673651FC7594A955C34422A8&opt_no=1&ino=46434&product_cut=&custom_head_img_gio=",
+          "sku": "01056930",
+          "color": "12 크림슨",
+          "x": 57.6,
+          "y": 26.13
+        },
+        "kr-edit-celeb-32-sku-01056930": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/11/96daad60bde455bca97c62f63bf27588.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=27C35BD983F01B2EC89839A0DB98CF46&opt_no=1&ino=46172&product_cut=&custom_head_img_gio=",
+          "sku": "01056930",
+          "color": "11 클래식레드",
+          "x": 67.8,
+          "y": 47.1
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-66-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-66-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/02/6c3ca6f80f1363da77aef69ae5cbc9eb.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4E48E11186CA9F89E7FA695189250C26&ctype=1&ctype=1001",
+          "sku": "01056930",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-21-sku-01056930": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-21-sku-01056930.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/29/4f6647ab984e212753c8c1c52d2bca51.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4E48E11186CA9F89E7FA695189250C26&ctype=1&ctype=1001",
+          "sku": "01056930",
+          "color": "크림슨",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-32-sku-01056930": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-32-sku-01056930.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/11/3b31f1f0f709861b755fa0dd118403ab.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=4E48E11186CA9F89E7FA695189250C26&ctype=1&ctype=1001",
+          "sku": "01056930",
+          "color": "클래식레드",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356951",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 메리노울 크루넥 니트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=31F05222CDC3AC83F6318ABB45F78478&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-72-top"
+      ],
+      "amount": 59800,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356951",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=31F05222CDC3AC83F6318ABB45F78478&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 미스틱핑크",
+        "02 블루",
+        "03 멜란지그레이",
+        "04 피스타치오",
+        "05 스노우화이트",
+        "06 레몬옐로우",
+        "07 베이지",
+        "08 딥브라운",
+        "09 퍼플"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-72-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-72-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/02/867c275c2d0ef9455ca6514545b5caad.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=31F05222CDC3AC83F6318ABB45F78478&ctype=1&ctype=1002",
+          "sku": "05356951",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116925",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 기모 스트레이트 치노 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E9607176CE56FB1125038DDA1D92599C&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-74-bottom"
+      ],
+      "amount": 49800,
+      "regularAmount": 49800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01116925",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E9607176CE56FB1125038DDA1D92599C&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 브리티쉬카키",
+        "02 올리브",
+        "03 다크그레이",
+        "04 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-74-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-74-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/21/ab077490ac2c0edb3d5e10fcb6cd3911.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E9607176CE56FB1125038DDA1D92599C&ctype=1&ctype=1001",
+          "sku": "01116925",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01075915",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] CLOUD LIGHT 경량 패딩 베스트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=2C84FE916D841B2AC68443FAD0CADC20&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-16-top"
+      ],
+      "amount": 33300,
+      "regularAmount": 43800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01075915",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2C84FE916D841B2AC68443FAD0CADC20&ctype=1&ctype=1001",
+      "colorOptions": [
+        "04 블랙",
+        "01 스톤",
+        "02 다크네이비",
+        "03 건메탈"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-16-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-16-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202509/19/17edf62b4cbe254313b202c3470f673f.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2C84FE916D841B2AC68443FAD0CADC20&ctype=1&ctype=1001",
+          "sku": "01075915",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376916",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 후리스 보아 자켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=908C4ECA656F488B68B74B42D861EA77&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-17-top"
+      ],
+      "amount": 77600,
+      "regularAmount": 99800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05376916",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=908C4ECA656F488B68B74B42D861EA77&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 아이보리",
+        "02 브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-17-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-17-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/10/b84d3d131615de089f1f1942b34fa43e.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=908C4ECA656F488B68B74B42D861EA77&ctype=1&ctype=1002",
+          "sku": "05376916",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356937",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 울혼방 크루넥 니트 가디건",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=FD3DEB2DC8E1BDD84299C83E163EFEB0&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-27-top"
+      ],
+      "amount": 39800,
+      "regularAmount": 39800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356937",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FD3DEB2DC8E1BDD84299C83E163EFEB0&ctype=1&ctype=1002",
+      "colorOptions": [
+        "02 코코아브라운",
+        "01 베이지",
+        "03 딥퍼플",
+        "04 오트밀+네이비 STR",
+        "05 다크그레이+베이지 STR",
+        "06 멜란지그레이",
+        "07 레드"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-27-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-27-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/14/38fcef8e87548e5bde7ba86a8e2e3807.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FD3DEB2DC8E1BDD84299C83E163EFEB0&ctype=1&ctype=1002",
+          "sku": "05356937",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326904",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 립 크루넥 긴팔티(SLD/STR)",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=2F4F6885175C46339053837087369CF4&ctype=1&ctype=3351",
+      "itemIds": [
+        "kr-edit-celeb-30-top"
+      ],
+      "amount": 17600,
+      "regularAmount": 19800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05326904",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2F4F6885175C46339053837087369CF4&ctype=1&ctype=3351",
+      "colorOptions": [
+        "03 멜란지그레이",
+        "01 화이트",
+        "02 브라운+아이보리 STR",
+        "04 차콜+아이보리 STR",
+        "05 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-30-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-30-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/07/fc937a07df7b4716cf3ef08b5c2bbdfb.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=2F4F6885175C46339053837087369CF4&ctype=1&ctype=3351",
+          "sku": "05326904",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01055924",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 메리노울 라운드넥 니트 가디건",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=D22BB534B7964C0CAFAB6AAB1995F000&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-33-top"
+      ],
+      "amount": 89800,
+      "regularAmount": 108000,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01055924",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D22BB534B7964C0CAFAB6AAB1995F000&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 블랙",
+        "02 커피",
+        "03 미드그레이"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-33-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-33-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/14/eae067ecb8986a4a25712474f5681d98.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D22BB534B7964C0CAFAB6AAB1995F000&ctype=1&ctype=1001",
+          "sku": "01055924",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356957",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 노르딕 크루넥 긴팔 가디건",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=956A6ECBC08F75FB95714BC8F010D847&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-35-top"
+      ],
+      "amount": 62000,
+      "regularAmount": 69800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356957",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=956A6ECBC08F75FB95714BC8F010D847&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 베이지+브라운",
+        "02 그레이+아이보리",
+        "03 핑크+브라운"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-35-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-35-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/14/e6b6bc38870dc0923bd42578ec161ed7.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=956A6ECBC08F75FB95714BC8F010D847&ctype=1&ctype=1002",
+          "sku": "05356957",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026958",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 테리 맨투맨",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E792BE11EA0744C27A3FAD77042C67B6&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-54-top"
+      ],
+      "amount": 15000,
+      "regularAmount": 19800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01026958",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E792BE11EA0744C27A3FAD77042C67B6&ctype=1&ctype=1001",
+      "colorOptions": [
+        "04 미드헤더그레이",
+        "01 블랙",
+        "02 화이트",
+        "03 라이트헤더그레이",
+        "05 차콜",
+        "10 그린",
+        "07 네이비",
+        "12 옐로우",
+        "13 오렌지",
+        "14 브릭레드",
+        "15 코코아브라운",
+        "06 바이올렛",
+        "08 더스티블루",
+        "09 틸그린",
+        "11 올리브"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-54-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-54-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/02/8ec673a9fa156db602629bb9eba26326.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E792BE11EA0744C27A3FAD77042C67B6&ctype=1&ctype=1001",
+          "sku": "01026958",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326909",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 나그랑 긴팔티",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=98DD3A0FA2C21F96B22C2CD1BDF94B1E&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-56-top",
+        "kr-edit-celeb-62-top"
+      ],
+      "amount": 16200,
+      "regularAmount": 24800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05326909",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=98DD3A0FA2C21F96B22C2CD1BDF94B1E&ctype=1&ctype=1002",
+      "colorOptions": [
+        "03 크림+블랙",
+        "01 크림+세이지"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-62-top": "크림+블랙"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-62-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/04/103038510410dfeb8ad08b2c9ef7adb5.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=1C8778EFEB3067ED40C2DEC6133B6A20&opt_no=1&ino=45363&product_cut=&custom_head_img_gio=",
+          "sku": "05326909",
+          "color": "03 크림+블랙",
+          "x": 67.2,
+          "y": 36.31
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-56-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-56-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/12/1edb58d2556dddd275ea8b9e9d78c3a1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=98DD3A0FA2C21F96B22C2CD1BDF94B1E&ctype=1&ctype=1002",
+          "sku": "05326909",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-62-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-62-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/12/1edb58d2556dddd275ea8b9e9d78c3a1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=98DD3A0FA2C21F96B22C2CD1BDF94B1E&ctype=1&ctype=1002",
+          "sku": "05326909",
+          "color": "크림+블랙",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01045907",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 코듀로이 셔켓",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=BE8DB1C59541C1462C935870F5BFEED5&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-60-top"
+      ],
+      "amount": 27400,
+      "regularAmount": 54800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01045907",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BE8DB1C59541C1462C935870F5BFEED5&ctype=1&ctype=1001",
+      "colorOptions": [
+        "04 다크브라운",
+        "01 다크네이비",
+        "02 스톤",
+        "03 팀버"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-60-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-60-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/17/5a3566c21c393a8f9ef3e2963362fa70.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BE8DB1C59541C1462C935870F5BFEED5&ctype=1&ctype=1001",
+          "sku": "01045907",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326930",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[무료배송/무료반품] [박현지] 기모 테리 맨투맨",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=CE8B37A150BC1C6A7F4A888FC99E688B&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-63-top"
+      ],
+      "amount": 21800,
+      "regularAmount": 21800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05326930",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=CE8B37A150BC1C6A7F4A888FC99E688B&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 버건디(AW)",
+        "02 라즈베리",
+        "03 살몬(AW)",
+        "04 옐로우",
+        "05 민트그린",
+        "06 틸그린(AW)",
+        "07 로얄블루",
+        "08 네이비(AW)",
+        "09 딥바이올렛(AW)",
+        "10 블랙(AW)",
+        "11 미드헤더그레이",
+        "12 그레이(AW)",
+        "14 토프"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-63-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-63-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/26/acd46421cd9db627685e643c76678460.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=CE8B37A150BC1C6A7F4A888FC99E688B&ctype=1&ctype=1002",
+          "sku": "05326930",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026981",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 기모 캐주얼 맨투맨",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E99687E0FD1A8B0023B6E77497EB8309&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-67-top"
+      ],
+      "amount": 32800,
+      "regularAmount": 32800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01026981",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E99687E0FD1A8B0023B6E77497EB8309&ctype=1&ctype=1001",
+      "colorOptions": [
+        "01 틸그린",
+        "02 화이트",
+        "03 미드헤더그레이",
+        "04 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-67-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-67-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/07/6c55ad74daafc73e9e8c562b96f3d394.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E99687E0FD1A8B0023B6E77497EB8309&ctype=1&ctype=1001",
+          "sku": "01026981",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05356946",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 하프집업 니트 풀오버",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=EDF5576F4A0C4D5635B4FA42D2546F9F&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-70-top",
+        "kr-edit-celeb-51-top"
+      ],
+      "amount": 59800,
+      "regularAmount": 59800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "05356946",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=EDF5576F4A0C4D5635B4FA42D2546F9F&ctype=1&ctype=1002",
+      "colorOptions": [
+        "01 미디엄그레이",
+        "02 라떼",
+        "03 초콜렛",
+        "04 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemColors": {
+        "kr-edit-celeb-51-top": "라떼"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-51-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/27/37e5604f1ebc1ecebc6e8738f832b929.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=FA66117AC43C1BA332DD7F5505B827D9&opt_no=1&ino=46388&product_cut=&custom_head_img_gio=",
+          "sku": "05356946",
+          "color": "02 라떼",
+          "x": 65.2,
+          "y": 37.87
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-70-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-70-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/10/bb76f35eed25142e73befa3c9c32508e.png",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=EDF5576F4A0C4D5635B4FA42D2546F9F&ctype=1&ctype=1002",
+          "sku": "05356946",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-51-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-51-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/15/9157f2d0ef4665c9cae2a1f0e7317186.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=EDF5576F4A0C4D5635B4FA42D2546F9F&ctype=1&ctype=1002",
+          "sku": "05356946",
+          "color": "라떼",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026980",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[무료배송/무료반품] [변우석] 기모 테리 맨투맨",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=58E9064982EB3A2CD6FA5D44859D9D4C&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-79-top"
+      ],
+      "amount": 21800,
+      "regularAmount": 21800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01026980",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=58E9064982EB3A2CD6FA5D44859D9D4C&ctype=1&ctype=1001",
+      "colorOptions": [
+        "16 블루",
+        "01 피치",
+        "02 더스티핑크",
+        "03 브라운",
+        "04 버건디",
+        "05 레드",
+        "06 러스트오렌지",
+        "07 카멜",
+        "08 머스타드옐로우",
+        "09 크림옐로우",
+        "10 세이지",
+        "11 다크올리브",
+        "12 포레스트그린",
+        "13 민트그린",
+        "14 틸그린",
+        "15 라이트블루",
+        "17 네이비",
+        "18 라벤더",
+        "19 딥바이올렛",
+        "20 블랙",
+        "21 차콜",
+        "22 미드헤더그레이",
+        "23 오트밀",
+        "24 화이트",
+        "25 토프"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-79-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-79-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/16/55fad9b6d4d7f7ea6f92dbba0f968703.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=58E9064982EB3A2CD6FA5D44859D9D4C&ctype=1&ctype=1001",
+          "sku": "01026980",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01025920",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "기모 테리 맨투맨(공용)",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=D488781B360B5821800A78A33EA6BCF8&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-87-top"
+      ],
+      "amount": 9900,
+      "regularAmount": 19800,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·선택 색상·사이즈 재고는 공식몰에서 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식 원본 판매 페이지의 동일 품번 확인. 함께 착용한 다른 의류는 별도 확인이 필요합니다.",
+      "sku": "01025920",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D488781B360B5821800A78A33EA6BCF8&ctype=1&ctype=1001",
+      "colorOptions": [
+        "04 피치",
+        "03 핑크",
+        "07 오렌지",
+        "09 옐로우",
+        "10 오트밀"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "itemImages": {
+        "kr-edit-celeb-87-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-87-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/17/b90a3d38aea9ca38264aba469e848920.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D488781B360B5821800A78A33EA6BCF8&ctype=1&ctype=1001",
+          "sku": "01025920",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "musinsa-exact-5661650",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 버티컬 텍스처드 코튼 핀턱 블라우스 [화이트]",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/5661650",
+      "itemIds": [
+        "kr-edit-celeb-278-top"
+      ],
+      "amount": 37390,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·색상·사이즈별 재고는 판매처 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "원본 화보 설명과 한소희 PICK 공식 판매 상품 대조",
+      "sku": "5661650",
+      "checkedAt": "2026-11-25T11:55:15.115781+00:00",
+      "validUntil": "2026-11-26T11:55:15.115781+00:00",
+      "evidenceUrl": "https://www.musinsa.com/products/5661650",
+      "colorOptions": [
+        "화이트"
+      ],
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "priceBasis": "공식 판매 페이지 조회 결과의 표시가 · 실시간 결제 가격 아님"
+    },
+    {
+      "id": "musinsa-exact-5504964",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 마이크로 데님 쇼츠 [화이트]",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/5504964",
+      "itemIds": [
+        "kr-edit-celeb-278-bottom"
+      ],
+      "amount": 25130,
+      "regularAmount": 35900,
+      "listed": true,
+      "shippingAmount": null,
+      "shippingNote": "배송비·색상·사이즈별 재고는 판매처 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "원본 화보 설명과 한소희 PICK 공식 판매 상품 대조",
+      "sku": "5504964",
+      "checkedAt": "2026-11-25T11:55:15.115781+00:00",
+      "validUntil": "2026-11-26T11:55:15.115781+00:00",
+      "evidenceUrl": "https://www.musinsa.com/products/5504964",
+      "colorOptions": [
+        "화이트"
+      ],
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "priceBasis": "공식 판매 페이지 조회 결과의 표시가 · 실시간 결제 가격 아님"
+    },
+    {
+      "id": "giordano-01074929",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 밀리터리 후드 파카",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=99FE1B52121C2A81D6738E4B4B0E64DF&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-4-top"
+      ],
+      "amount": 124000,
+      "regularAmount": 248000,
+      "listed": true,
+      "sku": "01074929",
+      "colorOptions": [
+        "02 그레이"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=99FE1B52121C2A81D6738E4B4B0E64DF&ctype=1&ctype=1001",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-4-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-4-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202512/30/e11d3f5838ad36120597dbee104ae64c.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=99FE1B52121C2A81D6738E4B4B0E64DF&ctype=1&ctype=1001",
+          "sku": "01074929",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01076916",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 울캐시미어 발마칸 코트",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=83B406E2E99520E0CB7674B3EDFDD382&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-18-top"
+      ],
+      "amount": 202700,
+      "regularAmount": 228000,
+      "listed": true,
+      "sku": "01076916",
+      "colorOptions": [
+        "01 토프헤링본",
+        "02 차콜",
+        "03 다크네이비"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=83B406E2E99520E0CB7674B3EDFDD382&ctype=1&ctype=1001",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-18-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-18-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/19/329b87d232a871b9e86f48d948577393.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=83B406E2E99520E0CB7674B3EDFDD382&ctype=1&ctype=1001",
+          "sku": "01076916",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01046907",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 코듀로이 포켓 셔츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=27C35BD983F01B2EC89839A0DB98CF46&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-32-top"
+      ],
+      "amount": 53100,
+      "regularAmount": 59800,
+      "listed": true,
+      "sku": "01046907",
+      "colorOptions": [
+        "04 더스티블루",
+        "01 듄카키",
+        "02 다크올리브",
+        "03 다크네이비",
+        "05 더스티핑크"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=27C35BD983F01B2EC89839A0DB98CF46&ctype=1&ctype=1001",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-32-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-32-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/11/96daad60bde455bca97c62f63bf27588.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=27C35BD983F01B2EC89839A0DB98CF46&ctype=1&ctype=1001",
+          "sku": "01046907",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416962",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 스트레이트 코듀로이 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=338316340ED22BDAF47A50D6EFD83D24&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-45-bottom",
+        "kr-edit-celeb-72-sku-05416962"
+      ],
+      "amount": 33000,
+      "regularAmount": 49800,
+      "listed": true,
+      "sku": "05416962",
+      "colorOptions": [
+        "06 블랙",
+        "01 아이보리",
+        "02 베이지",
+        "03 와인브라운",
+        "04 네이비",
+        "05 차콜"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=338316340ED22BDAF47A50D6EFD83D24&ctype=1&ctype=1002",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-72-sku-05416962": "와인브라운"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-72-sku-05416962": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202611/02/867c275c2d0ef9455ca6514545b5caad.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=31F05222CDC3AC83F6318ABB45F78478&opt_no=1&ino=46509&product_cut=&custom_head_img_gio=",
+          "sku": "05416962",
+          "color": "03 와인브라운",
+          "x": 70.4,
+          "y": 77.97
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-45-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-45-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/0b6ad2c39ae4ab6bda0b98bd3d196749.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=338316340ED22BDAF47A50D6EFD83D24&ctype=1&ctype=1002",
+          "sku": "05416962",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-72-sku-05416962": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-72-sku-05416962.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/02/10fc911b12786a81d816055f132221ab.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=338316340ED22BDAF47A50D6EFD83D24&ctype=1&ctype=1002",
+          "sku": "05416962",
+          "color": "와인브라운",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05415944",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 기모 스트레이트 데님 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=BB0DCE758B52E253524C2C71736E04DC&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-47-bottom",
+        "kr-edit-celeb-9-sku-05415944"
+      ],
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "sku": "05415944",
+      "colorOptions": [
+        "03 린스",
+        "01 워시드미디움블루",
+        "02 워시드딥블루",
+        "04 워시드그레이",
+        "05 에크루"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BB0DCE758B52E253524C2C71736E04DC&ctype=1&ctype=1002",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-9-sku-05415944": "린스"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-9-sku-05415944": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/11/8e3b5a14cfe8be24da761ec2f657f9f1.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=538883045C90D71099E2667C666ADD28&opt_no=1&ino=46140&product_cut=&custom_head_img_gio=",
+          "sku": "05415944",
+          "color": "03 린스",
+          "x": 78.8,
+          "y": 58.06
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-47-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-47-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/788040e0013f1dccd3923c26438a8789.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BB0DCE758B52E253524C2C71736E04DC&ctype=1&ctype=1002",
+          "sku": "05415944",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-9-sku-05415944": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-9-sku-05415944.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/788040e0013f1dccd3923c26438a8789.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=BB0DCE758B52E253524C2C71736E04DC&ctype=1&ctype=1002",
+          "sku": "05415944",
+          "color": "린스",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026952",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[변우석] 퍼펙트 크루넥 티셔츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+      "itemIds": [
+        "kr-edit-celeb-55-top",
+        "kr-edit-celeb-57-top",
+        "kr-edit-celeb-39-bottom",
+        "kr-edit-celeb-18-bottom",
+        "kr-edit-celeb-59-sku-01026952"
+      ],
+      "amount": 14800,
+      "regularAmount": 14800,
+      "listed": true,
+      "sku": "01026952",
+      "colorOptions": [
+        "27 오트밀",
+        "01 화이트",
+        "02 미드헤더그레이",
+        "04 블랙",
+        "05 다크네이비",
+        "06 더스티블루",
+        "08 콜그레이",
+        "09 마룬",
+        "12 모카",
+        "13 텐브라운",
+        "14 듄",
+        "16 올리브",
+        "17 다크올리브",
+        "20 제이드",
+        "21 차콜",
+        "22 틸그린",
+        "23 머스타드",
+        "24 시나몬",
+        "25 러스틱레드",
+        "26 드라이로즈"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-39-bottom": "화이트",
+        "kr-edit-celeb-18-bottom": "오트밀",
+        "kr-edit-celeb-59-sku-01026952": "머스타드"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-39-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/01/d0d58773f9c3c973be1f93f2dcf80486.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=D814795FF1B4A7B0ABE8DD0A591F1091&opt_no=1&ino=46132&product_cut=&custom_head_img_gio=",
+          "sku": "01026952",
+          "color": "01 화이트",
+          "x": 16.4,
+          "y": 90.3
+        },
+        "kr-edit-celeb-18-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/12/1665a8bdf6684a5dc86f3b3e7d64b00c.jpg#addimg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=83B406E2E99520E0CB7674B3EDFDD382&opt_no=1&ino=46503&product_cut=&custom_head_img_gio=",
+          "sku": "01026952",
+          "color": "27 오트밀",
+          "x": 54.6,
+          "y": 42.57
+        },
+        "kr-edit-celeb-59-sku-01026952": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/11/4c14e331eb2042e78646d5aebf6e4b4a.jpg#addimg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=E06EE9B718D16B4B468603E41F61F07B&opt_no=1&ino=46429&product_cut=&custom_head_img_gio=",
+          "sku": "01026952",
+          "color": "23 머스타드",
+          "x": 23.2,
+          "y": 94.68
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-55-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-55-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/16/ca5a850a8f7c804a850832301e7f2dae.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+          "sku": "01026952",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-57-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-57-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/16/ca5a850a8f7c804a850832301e7f2dae.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+          "sku": "01026952",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-39-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-39-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202607/14/33b8ad34a8459ba906696eeed7252a2d.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+          "sku": "01026952",
+          "color": "화이트",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-18-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-18-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/16/ca5a850a8f7c804a850832301e7f2dae.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+          "sku": "01026952",
+          "color": "오트밀",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-59-sku-01026952": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-59-sku-01026952.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202607/14/ce4e44cc46a29cd73943b684e9efa011.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=E30DEB87BA56FD27D241BE68E7D5D73A&ctype=1&ctype=1001",
+          "sku": "01026952",
+          "color": "머스타드",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326903",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 퍼펙트 긴팔 티셔츠 [11color]",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=DBF9F85D910FFA9C06236A9CFA41E884&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-58-top"
+      ],
+      "amount": 14800,
+      "regularAmount": 14800,
+      "listed": true,
+      "sku": "05326903",
+      "colorOptions": [
+        "01 브라운",
+        "02 크림",
+        "03 인디핑크",
+        "04 회보라",
+        "05 플럼",
+        "06 포레스트그린",
+        "07 청록",
+        "08 차콜",
+        "09 미드헤더그레이",
+        "10 화이트",
+        "11 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=DBF9F85D910FFA9C06236A9CFA41E884&ctype=1&ctype=1002",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-58-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-58-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202611/10/15813f4edd1750dde99f95a466fc768f.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=DBF9F85D910FFA9C06236A9CFA41E884&ctype=1&ctype=1002",
+          "sku": "05326903",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326906",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[문가영] 레이어드 배색 헨리넥 긴팔티",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=7360E5758529F8DDFC3108720BAB4492&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-61-top",
+        "kr-edit-celeb-17-sku-05326906"
+      ],
+      "amount": 24900,
+      "regularAmount": 39800,
+      "listed": true,
+      "sku": "05326906",
+      "colorOptions": [
+        "03 블랙/화이트 이너",
+        "01 브라운/아이보리 이너",
+        "02 카키/아이보리 이너"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7360E5758529F8DDFC3108720BAB4492&ctype=1&ctype=1002",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-17-sku-05326906": "브라운/아이보리 이너"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-17-sku-05326906": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/10/b84d3d131615de089f1f1942b34fa43e.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=908C4ECA656F488B68B74B42D861EA77&opt_no=1&ino=46066&product_cut=&custom_head_img_gio=",
+          "sku": "05326906",
+          "color": "01 브라운/아이보리 이너",
+          "x": 60.4,
+          "y": 62.6
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-61-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-61-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/04/db5f399575e8a4c2caf32d66280eddb8.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7360E5758529F8DDFC3108720BAB4492&ctype=1&ctype=1002",
+          "sku": "05326906",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-17-sku-05326906": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-17-sku-05326906.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/12/3639939aa9b42576cb4c19da91b98eea.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7360E5758529F8DDFC3108720BAB4492&ctype=1&ctype=1002",
+          "sku": "05326906",
+          "color": "브라운/아이보리 이너",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_ONLY"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416972",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "name": "[박현지] 기모 테리 루즈핏 트레이닝 팬츠",
+      "color": "사진 색상 · 판매처 옵션 확인",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=0EBDFDD5B18E5097D9A31AC997523231&ctype=1&ctype=1002",
+      "itemIds": [
+        "kr-edit-celeb-69-bottom"
+      ],
+      "amount": 34800,
+      "regularAmount": 34800,
+      "listed": true,
+      "sku": "05416972",
+      "colorOptions": [
+        "02 미드헤더그레이",
+        "01 라이트헤더그레이",
+        "03 딥브라운",
+        "04 블랙"
+      ],
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 상품 메타데이터의 상품명·출처와 상품 상세 SKU를 대조하고 사진의 의류 종류 확인",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=0EBDFDD5B18E5097D9A31AC997523231&ctype=1&ctype=1002",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-69-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-69-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/21/4ca6da79d541f295070947f04310d15d.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=0EBDFDD5B18E5097D9A31AC997523231&ctype=1&ctype=1002",
+          "sku": "05416972",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1JP7151",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "정해인 중경량시어쉘 패딩후드점퍼",
+      "color": "BLUE / GREY",
+      "url": "https://tbhshop.co.kr/goods/view/27225",
+      "itemIds": [
+        "kr-edit-celeb-214-top"
+      ],
+      "amount": 116100,
+      "regularAmount": 159000,
+      "listed": true,
+      "sku": "M1JP7151",
+      "colorOptions": [
+        "BLUE",
+        "GREY"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/27225",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-214-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-214-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1JP7151/M1JP7151GR_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/27225",
+          "sku": "M1JP7151",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-MAPT71A3",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "두굿_[웜]정해인 세미와이드밴딩슬랙스",
+      "color": "BROWN / GREY / BLACK / L/GREY / L/BEIGE / GREYISH KHAKI / BEIGE",
+      "url": "https://tbhshop.co.kr/goods/view/21952",
+      "itemIds": [
+        "kr-edit-celeb-215-bottom"
+      ],
+      "amount": 39900,
+      "regularAmount": 79900,
+      "listed": true,
+      "sku": "MAPT71A3",
+      "colorOptions": [
+        "BROWN",
+        "GREY",
+        "BLACK",
+        "L/GREY",
+        "L/BEIGE",
+        "GREYISH KHAKI",
+        "BEIGE"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/21952",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-215-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-215-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/A/MAPT71A3/MAPT71A3BR_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/21952",
+          "sku": "MAPT71A3",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1JP6173",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "[COUTURE]정해인 레더 집업트러커",
+      "color": "BROWN",
+      "url": "https://tbhshop.co.kr/goods/view/26806",
+      "itemIds": [
+        "kr-edit-celeb-216-top"
+      ],
+      "amount": 197100,
+      "regularAmount": 219000,
+      "listed": true,
+      "sku": "M1JP6173",
+      "colorOptions": [
+        "BROWN"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26806",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-216-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-216-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1JP6173/M1JP6173BR_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26806",
+          "sku": "M1JP6173",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1JP8170",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "[COUTURE]정해인 스웨이드 무스탕",
+      "color": "BLACK / CAMEL",
+      "url": "https://tbhshop.co.kr/goods/view/27215",
+      "itemIds": [
+        "kr-edit-celeb-217-top"
+      ],
+      "amount": 269100,
+      "regularAmount": 299000,
+      "listed": true,
+      "sku": "M1JP8170",
+      "colorOptions": [
+        "BLACK",
+        "CAMEL"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/27215",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-217-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-217-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1JP8170/M1JP8170CA_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/27215",
+          "sku": "M1JP8170",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1JP6102",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "정해인 스웨이드 블루종",
+      "color": "CAMEL / D/GREY",
+      "url": "https://tbhshop.co.kr/goods/view/26746",
+      "itemIds": [
+        "kr-edit-celeb-218-top"
+      ],
+      "amount": 143200,
+      "regularAmount": 199000,
+      "listed": true,
+      "sku": "M1JP6102",
+      "colorOptions": [
+        "CAMEL",
+        "D/GREY"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "matchEvidence": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "보존된 원본 사진 URL 안의 품번과 공식 상품 스키마 SKU 일치",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26746",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemImages": {
+        "kr-edit-celeb-218-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-218-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1JP6102/M1JP6102CA_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26746",
+          "sku": "M1JP6102",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "musinsa-exact-5795971",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 레이스 트림 반소매 저지 가디건 [블랙]",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/5795971",
+      "itemIds": [
+        "kr-edit-celeb-279-top"
+      ],
+      "amount": 25900,
+      "regularAmount": 25900,
+      "listed": true,
+      "sku": "5795971",
+      "colorOptions": [
+        "블랙"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5795971",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "musinsa-exact-5795973",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 레이스 트림 저지 미니 스코츠 [블랙]",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/5795973",
+      "itemIds": [
+        "kr-edit-celeb-279-bottom"
+      ],
+      "amount": 26890,
+      "regularAmount": 35900,
+      "listed": true,
+      "sku": "5795973",
+      "colorOptions": [
+        "블랙"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5795973",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "musinsa-exact-5795921",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 슬림 홀터 탑 [블랙]",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/5795921",
+      "itemIds": [
+        "kr-edit-celeb-276-top"
+      ],
+      "amount": 15900,
+      "regularAmount": 15900,
+      "listed": true,
+      "sku": "5795921",
+      "colorOptions": [
+        "블랙"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5795921",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "musinsa-exact-5661621",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 폴카 도트 니 렝스 스커트 [크림]",
+      "color": "크림",
+      "url": "https://www.musinsa.com/products/5661621",
+      "itemIds": [
+        "kr-edit-celeb-276-bottom"
+      ],
+      "amount": 25930,
+      "regularAmount": 39900,
+      "listed": true,
+      "sku": "5661621",
+      "colorOptions": [
+        "크림"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5661621",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "musinsa-exact-5795922",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 슬림 홀터 탑 [화이트]",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/5795922",
+      "itemIds": [
+        "kr-edit-celeb-282-top"
+      ],
+      "amount": 15900,
+      "regularAmount": 15900,
+      "listed": false,
+      "sku": "5795922",
+      "colorOptions": [
+        "화이트"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5795922",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "musinsa-exact-5661617",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 나일론 루치드 롱 스커트 [화이트]",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/5661617",
+      "itemIds": [
+        "kr-edit-celeb-282-bottom"
+      ],
+      "amount": 56910,
+      "regularAmount": 59900,
+      "listed": true,
+      "sku": "5661617",
+      "colorOptions": [
+        "화이트"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 쿠폰 적용 전 · 배송비 별도",
+      "matchEvidence": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "outfitEvidenceUrl": "https://www.musinsa.com/content/1494162537640662084",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 화보 설명의 세트 제품명과 판매 페이지 상품명·색상 및 보존 사진 대조",
+      "evidenceUrl": "https://www.musinsa.com/products/5661617",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "29cm-4156415",
+      "store": "29CM",
+      "brand": "오버듀플레어",
+      "name": "RACCOON SEMI-CROP CARDIGAN_BUTTER YELLOW",
+      "color": "BUTTER YELLOW",
+      "url": "https://www.29cm.co.kr/products/4156415",
+      "itemIds": [
+        "kr-edit-soft-top"
+      ],
+      "amount": 152100,
+      "regularAmount": 169000,
+      "listed": true,
+      "sku": "4156415",
+      "colorOptions": [
+        "BUTTER YELLOW"
+      ],
+      "priceBasis": "공식 판매 페이지 조회 표시가 · 배송비 별도",
+      "matchEvidence": "원본 29 EDITION 소개 제품의 구매 링크와 노란 세미 크롭 카디건 사진 대조",
+      "outfitEvidenceUrl": "https://www.29cm.co.kr/content/29edition/2026/08/overdueflair?cache=true",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "원본 29 EDITION 소개 제품의 구매 링크와 노란 세미 크롭 카디건 사진 대조",
+      "evidenceUrl": "https://www.29cm.co.kr/products/4156415",
+      "checkedAt": "2026-11-25T12:23:03.819100+00:00",
+      "validUntil": "2026-11-26T12:23:03.819100+00:00"
+    },
+    {
+      "id": "giordano-05494960",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=1BBD187FE4EB0CF618B68F80300B6B13",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=1BBD187FE4EB0CF618B68F80300B6B13",
+      "itemIds": [
+        "kr-edit-celeb-6-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05494960",
+      "name": "[박현지] G-MOTION 레깅스",
+      "amount": 24800,
+      "regularAmount": 29800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "02 블랙",
+        "01 브라운"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-6-bottom": "블랙"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-6-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/20/11a15db65772fb9b5e3dd6a8f46bb879.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=A21FEC77B00CAE629FF7E0DF7F9189F1&opt_no=1&ino=46743&product_cut=&custom_head_img_gio=",
+          "sku": "05494960",
+          "color": "02 블랙",
+          "x": 47.8,
+          "y": 89.05
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-6-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-6-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/15/f406a1addf164bb763f6933be768480e.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=1BBD187FE4EB0CF618B68F80300B6B13",
+          "sku": "05494960",
+          "color": "블랙",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416933",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=A3606CCC20C737974FCE876906A56E94",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A3606CCC20C737974FCE876906A56E94",
+      "itemIds": [
+        "kr-edit-celeb-17-bottom",
+        "kr-edit-celeb-23-sku-05416933"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05416933",
+      "name": "[문가영] 데님 와이드 팬츠",
+      "amount": 48800,
+      "regularAmount": 59800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 아이보리",
+        "02 모카브라운",
+        "03 워시드블랙",
+        "04 워시드딥블루"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-17-bottom": "모카브라운",
+        "kr-edit-celeb-23-sku-05416933": "아이보리"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-17-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/10/b84d3d131615de089f1f1942b34fa43e.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=908C4ECA656F488B68B74B42D861EA77&opt_no=1&ino=46066&product_cut=&custom_head_img_gio=",
+          "sku": "05416933",
+          "color": "02 모카브라운",
+          "x": 61.4,
+          "y": 91.55
+        },
+        "kr-edit-celeb-23-sku-05416933": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/26/b469fe7f66bebbdc196a2cafebf9902f.jpg#addimg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=F39D49D6D1636978B5315DFD8CDCECC6&opt_no=1&ino=46323&product_cut=&custom_head_img_gio=",
+          "sku": "05416933",
+          "color": "01 아이보리",
+          "x": 60.4,
+          "y": 77.31
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-17-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-17-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/03/c461fe7b569d059d9c10a2463e3d59cb.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A3606CCC20C737974FCE876906A56E94",
+          "sku": "05416933",
+          "color": "모카브라운",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_ONLY"
+        },
+        "kr-edit-celeb-23-sku-05416933": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-23-sku-05416933.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/d01761d6d11b18531905ca9b137534d8.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A3606CCC20C737974FCE876906A56E94",
+          "sku": "05416933",
+          "color": "아이보리",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01055926",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=481AF9087D9CC317A4264041C7F8661B",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=481AF9087D9CC317A4264041C7F8661B",
+      "itemIds": [
+        "kr-edit-celeb-19-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "01055926",
+      "name": "[변우석] 꽈배기 터틀넥 니트",
+      "amount": 108000,
+      "regularAmount": 108000,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 아이보리",
+        "02 라이트그레이트위스트"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-19-bottom": "아이보리"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-19-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202510/22/73ee57a94adb7ebc67f228cee76a3479.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=7158CDF5A33335BEE6C330F1B470DFF0&opt_no=1&ino=40973&product_cut=&custom_head_img_gio=",
+          "sku": "01055926",
+          "color": "01 아이보리",
+          "x": 56.8,
+          "y": 32.24
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-19-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-19-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202510/22/8ed7b4df565626d8d844b954ce25bf72.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=481AF9087D9CC317A4264041C7F8661B",
+          "sku": "01055926",
+          "color": "아이보리",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01115948",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=A636F784EA91E180AAC9E1B229D1A7A9",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A636F784EA91E180AAC9E1B229D1A7A9",
+      "itemIds": [
+        "kr-edit-celeb-20-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "01115948",
+      "name": "[변우석] 와이드 기모 데님 팬츠",
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "03 워시드그레이",
+        "01 미디엄워시드블루",
+        "02 다크워시드블루",
+        "04 워시드블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-20-bottom": "워시드그레이"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-20-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202509/04/ec8d9a1ded27395ab8f03d319851c9f1.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=6DF9168027AF4CED3AC509F243C19FC7&opt_no=1&ino=40961&product_cut=&custom_head_img_gio=",
+          "sku": "01115948",
+          "color": "03 워시드그레이",
+          "x": 58.4,
+          "y": 50.23
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-20-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-20-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202510/14/09cca339e784123aafbd3823522834e1.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=A636F784EA91E180AAC9E1B229D1A7A9",
+          "sku": "01115948",
+          "color": "워시드그레이",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116950",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=668D37DEF337D43392733BF92CDF89B7",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=668D37DEF337D43392733BF92CDF89B7",
+      "itemIds": [
+        "kr-edit-celeb-21-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "01116950",
+      "name": "[변우석] 테리 스트레이트 트레이닝 팬츠",
+      "amount": 32800,
+      "regularAmount": 32800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 라이트헤더그레이",
+        "02 미드헤더그레이",
+        "03 차콜",
+        "04 네이비",
+        "05 블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-21-bottom": "라이트헤더그레이"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-21-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/01/3717d586563ad8f48563167d447950ee.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=518ED5DE673651FC7594A955C34422A8&opt_no=1&ino=46434&product_cut=&custom_head_img_gio=",
+          "sku": "01116950",
+          "color": "01 라이트헤더그레이",
+          "x": 37.8,
+          "y": 77.46
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-21-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-21-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/30/cf1e98b1d0a7d972bcb665ec962bb99a.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=668D37DEF337D43392733BF92CDF89B7",
+          "sku": "01116950",
+          "color": "라이트헤더그레이",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326518",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=25FC529DF9CA02EF7CFAF46A84CA54F1",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=25FC529DF9CA02EF7CFAF46A84CA54F1",
+      "itemIds": [
+        "kr-edit-celeb-27-sku-05326518"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05326518",
+      "name": "베이직 반팔 티셔츠 (퍼펙트티)",
+      "amount": 10000,
+      "regularAmount": 11800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "06 화이트",
+        "19 블랙",
+        "18 라이트헤더그레이"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-27-sku-05326518": "화이트"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-27-sku-05326518": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/14/38fcef8e87548e5bde7ba86a8e2e3807.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=FD3DEB2DC8E1BDD84299C83E163EFEB0&opt_no=1&ino=45699&product_cut=&custom_head_img_gio=",
+          "sku": "05326518",
+          "color": "06 화이트",
+          "x": 44.8,
+          "y": 65.88
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-27-sku-05326518": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-27-sku-05326518.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202602/04/d1c9410d1b462b449b99c551863102c2.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=25FC529DF9CA02EF7CFAF46A84CA54F1",
+          "sku": "05326518",
+          "color": "화이트",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416936",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=913926DBD9B2E7C550A72CB375B0CF10",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=913926DBD9B2E7C550A72CB375B0CF10",
+      "itemIds": [
+        "kr-edit-celeb-28-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05416936",
+      "name": "[문가영] 데님 배럴핏 커브드 팬츠",
+      "amount": 48800,
+      "regularAmount": 59800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "03 워시드미디엄블루",
+        "04 워시드딥블루"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-28-bottom": "워시드딥블루"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-28-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/17/21cf6ea6dc684b2d029f0faabde6c76e.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=FE909A88E0CF1F8A693A3F25476F208E&opt_no=1&ino=46025&product_cut=&custom_head_img_gio=",
+          "sku": "05416936",
+          "color": "04 워시드딥블루",
+          "x": 64.8,
+          "y": 85.29
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-28-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-28-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/28/e3df46c4c4f2417586308609830d495f.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=913926DBD9B2E7C550A72CB375B0CF10",
+          "sku": "05416936",
+          "color": "워시드딥블루",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01026540",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=59521B33A3ACB8A6FC4AD34F70F962F7",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=59521B33A3ACB8A6FC4AD34F70F962F7",
+      "itemIds": [
+        "kr-edit-celeb-36-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "01026540",
+      "name": "[변우석] 베이직 반팔티(퍼펙트티)",
+      "amount": 8000,
+      "regularAmount": 11800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "20 블랙",
+        "16 콜그레이",
+        "17 미드헤더그레이",
+        "18 라이트헤더그레이",
+        "19 화이트",
+        "07 크림",
+        "11 더스티민트",
+        "15 퍼플",
+        "06 옐로우"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-36-bottom": "퍼플"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-36-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/08/bb742c659f30127afb760cc5ca0f8d2a.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=81AE7ED33D25DD9A112C5C061B039E95&opt_no=1&ino=40145&product_cut=&custom_head_img_gio=",
+          "sku": "01026540",
+          "color": "15 퍼플",
+          "x": 69.6,
+          "y": 45.07
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-36-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-36-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202603/09/43ab337c863d225dffa140f77acddeeb.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=59521B33A3ACB8A6FC4AD34F70F962F7",
+          "sku": "01026540",
+          "color": "퍼플",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326530",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=22600C7D4D6424F05F02D5088EC3411E",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=22600C7D4D6424F05F02D5088EC3411E",
+      "itemIds": [
+        "kr-edit-celeb-46-sku-05326530",
+        "kr-edit-celeb-24-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05326530",
+      "name": "베이직 탱크탑",
+      "amount": 10000,
+      "regularAmount": 11800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "08 미드헤더그레이",
+        "01 화이트",
+        "07 블루+네이비 STR",
+        "10 블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-46-sku-05326530": "화이트",
+        "kr-edit-celeb-24-bottom": "화이트"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-46-sku-05326530": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/08/6035d147c6d803730173705b5024c24c.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=A735AF4971CFC7C1E31BC3CBE493485D&opt_no=1&ino=43319&product_cut=&custom_head_img_gio=",
+          "sku": "05326530",
+          "color": "01 화이트",
+          "x": 46.8,
+          "y": 33.65
+        },
+        "kr-edit-celeb-24-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/14/6045a8c9c2b1da0b1ce7dc1e54363888.jpg#addimg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=D2D195657240F493374E95E2B75CC8CF&opt_no=1&ino=46785&product_cut=&custom_head_img_gio=",
+          "sku": "05326530",
+          "color": "01 화이트",
+          "x": 55.2,
+          "y": 68.54
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-46-sku-05326530": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-46-sku-05326530.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202604/21/1a5764b61ab876c0cd0efa397ba5e422.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=22600C7D4D6424F05F02D5088EC3411E",
+          "sku": "05326530",
+          "color": "화이트",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        },
+        "kr-edit-celeb-24-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-24-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202604/21/1a5764b61ab876c0cd0efa397ba5e422.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=22600C7D4D6424F05F02D5088EC3411E",
+          "sku": "05326530",
+          "color": "화이트",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05376901",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=53FEEE13CF9A01B0DEA824B1D15EFE77",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=53FEEE13CF9A01B0DEA824B1D15EFE77",
+      "itemIds": [
+        "kr-edit-celeb-50-top"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05376901",
+      "name": "[박현지] 페이크레더 자켓",
+      "amount": 105000,
+      "regularAmount": 158000,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 브라운",
+        "02 블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-50-top": "블랙"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-50-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/27/242e47230d700460f9867dfd8d01a7c7.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=9AF9B6B820BC062543DAC164510BEB65&opt_no=1&ino=42177&product_cut=&custom_head_img_gio=",
+          "sku": "05376901",
+          "color": "02 블랙",
+          "x": 69.8,
+          "y": 28.33
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-50-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-50-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202609/09/69fc588731823b40048c05fd49cfdc34.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=53FEEE13CF9A01B0DEA824B1D15EFE77",
+          "sku": "05376901",
+          "color": "블랙",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326905",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=FD2674EDAFB5A32BDBA7302D6213DCB5",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FD2674EDAFB5A32BDBA7302D6213DCB5",
+      "itemIds": [
+        "kr-edit-celeb-52-top"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05326905",
+      "name": "립 헨리넥 긴팔티",
+      "amount": 16200,
+      "regularAmount": 24800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 화이트",
+        "02 라이트헤더그레이",
+        "03 다크브라운",
+        "04 미드헤더그레이",
+        "05 블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-52-top": "라이트헤더그레이"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-52-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/07/c979c2da8727537a1d25c2e337b08aa1.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=BB50758B477E3643A9D7A4A643F62BAE&opt_no=1&ino=45860&product_cut=&custom_head_img_gio=",
+          "sku": "05326905",
+          "color": "02 라이트헤더그레이",
+          "x": 81.6,
+          "y": 45.54
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-52-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-52-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202608/11/769680ce82070fc69925c4a2cf74ea73.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=FD2674EDAFB5A32BDBA7302D6213DCB5",
+          "sku": "05326905",
+          "color": "라이트헤더그레이",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05416967",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=7A0AE575E016A6E70DB0B8FECAEFEF8B",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7A0AE575E016A6E70DB0B8FECAEFEF8B",
+      "itemIds": [
+        "kr-edit-celeb-63-bottom"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05416967",
+      "name": "[문가영] 기모 배럴핏 코듀로이 팬츠",
+      "amount": 59800,
+      "regularAmount": 59800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "02 블랙",
+        "01 크림"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-63-bottom": "크림"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-63-bottom": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/26/acd46421cd9db627685e643c76678460.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=CE8B37A150BC1C6A7F4A888FC99E688B&opt_no=1&ino=46854&product_cut=&custom_head_img_gio=",
+          "sku": "05416967",
+          "color": "01 크림",
+          "x": 64,
+          "y": 94.99
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-63-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-63-bottom.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/26/c5ac96914694527365d0bbe67a004b5e.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=7A0AE575E016A6E70DB0B8FECAEFEF8B",
+          "sku": "05416967",
+          "color": "크림",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-01116948",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=60200E07C7E6463039EDE4A8B62769BF",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=60200E07C7E6463039EDE4A8B62769BF",
+      "itemIds": [
+        "kr-edit-celeb-66-sku-01116948"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "01116948",
+      "name": "[변우석] 기모 와이드 데님 팬츠",
+      "amount": 57600,
+      "regularAmount": 64800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 미디엄워시드블루",
+        "02 다크인디고"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-66-sku-01116948": "미디엄워시드블루"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-66-sku-01116948": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/02/6c3ca6f80f1363da77aef69ae5cbc9eb.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=4E48E11186CA9F89E7FA695189250C26&opt_no=1&ino=46444&product_cut=&custom_head_img_gio=",
+          "sku": "01116948",
+          "color": "01 미디엄워시드블루",
+          "x": 34,
+          "y": 89.2
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-66-sku-01116948": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-66-sku-01116948.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/27/515020eaf8c4071130911198b9593809.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=60200E07C7E6463039EDE4A8B62769BF",
+          "sku": "01116948",
+          "color": "미디엄워시드블루",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05326933",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=6DE98ECD7C6399FCF1571DD300B26EE1",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=6DE98ECD7C6399FCF1571DD300B26EE1",
+      "itemIds": [
+        "kr-edit-celeb-69-top"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05326933",
+      "name": "[박현지] 기모 테리 후드 집업",
+      "amount": 59800,
+      "regularAmount": 59800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "01 미드헤더그레이",
+        "02 블랙"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-69-top": "미드헤더그레이"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-69-top": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202610/21/4ca6da79d541f295070947f04310d15d.jpg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=0EBDFDD5B18E5097D9A31AC997523231&opt_no=1&ino=46585&product_cut=&custom_head_img_gio=",
+          "sku": "05326933",
+          "color": "01 미드헤더그레이",
+          "x": 67.4,
+          "y": 40.22
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-69-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-69-top.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/20/8303c6a96804a4501e01f32026a0f2b3.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=6DE98ECD7C6399FCF1571DD300B26EE1",
+          "sku": "05326933",
+          "color": "미드헤더그레이",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "giordano-05543512",
+      "store": "지오다노 공식몰",
+      "brand": "GIORDANO",
+      "url": "https://www.giordano.co.kr/shop/detail.php?pno=D6F0FFD9DD59848ED1B74AD799489755",
+      "evidenceUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D6F0FFD9DD59848ED1B74AD799489755",
+      "itemIds": [
+        "kr-edit-celeb-53-sku-05543512"
+      ],
+      "color": "사진별 연결 색상 · 옵션 확인",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "relationship": "EXACT_STYLE",
+      "difference": "공식몰 원본 사진의 코디상품 태그에 명시된 품번과 판매 SKU 일치",
+      "sku": "05543512",
+      "name": "[박현지] 끈조절 크롭 브라탑 (패드 내장)",
+      "amount": 21200,
+      "regularAmount": 29800,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 쿠폰 적용 전 · 배송비 별도",
+      "colorOptions": [
+        "02 블랙",
+        "01 화이트"
+      ],
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "itemColors": {
+        "kr-edit-celeb-53-sku-05543512": "블랙"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-53-sku-05543512": {
+          "imageSource": "https://www.giordano.co.kr/_data/attach/202609/03/6dbb776db932dfb4951a51d7bd244050.jpg#addimg",
+          "galleryUrl": "https://www.giordano.co.kr/main/exec.php?exec_file=shop%2FgetAjaxData.php&exec=getAddImgList&hash=0A2FCF7AF17B4C9360422E84EF5D5D68&opt_no=1&ino=45743&product_cut=&custom_head_img_gio=",
+          "sku": "05543512",
+          "color": "02 블랙",
+          "x": 49.8,
+          "y": 58.22
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-53-sku-05543512": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-53-sku-05543512.jpg",
+          "sourceUrl": "https://www.giordano.co.kr/_data/attach/202610/08/49fa7746f0a8919ce9004ee3528df5b0.jpg",
+          "productUrl": "https://www.giordano.co.kr/shop/detail.php?pno=D6F0FFD9DD59848ED1B74AD799489755",
+          "sku": "05543512",
+          "color": "블랙",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-MZDJ8102",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "정해인 두굿_후드숏다운점퍼",
+      "color": "BLACK / D/GREY / L/GREY",
+      "url": "https://tbhshop.co.kr/goods/view/24956",
+      "itemIds": [
+        "kr-edit-celeb-215-top"
+      ],
+      "amount": 129000,
+      "regularAmount": 229000,
+      "listed": true,
+      "sku": "MZDJ8102",
+      "colorOptions": [
+        "BLACK",
+        "D/GREY",
+        "L/GREY"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "공식 코디상품 연결과 동일 인물·착장·촬영 배경의 상품 사진 대조",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/24956",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "outfitEvidenceUrl": "https://admin.tbhshop.co.kr/api/products/21952/coordi-products",
+      "itemImages": {
+        "kr-edit-celeb-215-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-215-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/Z/MZDJ8102/MZDJ8102LG_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/24956",
+          "sku": "MZDJ8102",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1CD7120",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "name": "[안티필링]정해인 라운드집업 세미오버핏 가디건",
+      "color": "BLACK / M/BEIGE",
+      "url": "https://tbhshop.co.kr/goods/view/27148",
+      "itemIds": [
+        "kr-edit-celeb-217-sku-M1CD7120"
+      ],
+      "amount": 89100,
+      "regularAmount": 99000,
+      "listed": true,
+      "sku": "M1CD7120",
+      "colorOptions": [
+        "BLACK",
+        "M/BEIGE"
+      ],
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "difference": "공식 코디상품 연결과 동일 인물·착장·촬영 배경의 상품 사진 대조",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/27148",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "outfitEvidenceUrl": "https://admin.tbhshop.co.kr/api/products/27215/coordi-products",
+      "itemImages": {
+        "kr-edit-celeb-217-sku-M1CD7120": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-217-sku-M1CD7120.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1CD7120/M1CD7120ME_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/27148",
+          "sku": "M1CD7120",
+          "color": "",
+          "colorMatched": false,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1PT3178",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26248",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26248",
+      "itemIds": [
+        "kr-edit-celeb-222-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1PT3178",
+      "name": "정해인 [프리미엄]세미와이드조직변형팬츠",
+      "amount": 109000,
+      "regularAmount": 109000,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "D/BEIGE",
+        "OATMEAL"
+      ],
+      "color": "OATMEAL",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-222-bottom": "OATMEAL"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-222-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/222.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3178/M1PT3178OT_T01_1.jpg",
+          "sku": "M1PT3178",
+          "color": "OT",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26248",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-222-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-222-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3178/M1PT3178OT_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26248",
+          "sku": "M1PT3178",
+          "color": "OATMEAL",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1PT3174",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/25836",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/25836",
+      "itemIds": [
+        "kr-edit-celeb-228-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1PT3174",
+      "name": "[3차 리오더] 정해인 [COUTURE]세미와이드퍼티그팬츠",
+      "amount": 62900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "CREAM",
+        "D/GREY",
+        "KHAKI",
+        "L/GREY"
+      ],
+      "color": "KHAKI",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-228-bottom": "KHAKI"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-228-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/228.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3174/M1PT3174KH_T01_1.jpg",
+          "sku": "M1PT3174",
+          "color": "KH",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25836",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-228-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-228-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3174/M1PT3174KH_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25836",
+          "sku": "M1PT3174",
+          "color": "KHAKI",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1PT3176",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26246",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26246",
+      "itemIds": [
+        "kr-edit-celeb-230-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1PT3176",
+      "name": "정해인 [COUTURE]세미와이드린넨혼방조직변형팬츠",
+      "amount": 89900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "CREAM"
+      ],
+      "color": "CREAM",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-230-bottom": "CREAM"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-230-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/230.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3176/M1PT3176CR_T01_1.jpg",
+          "sku": "M1PT3176",
+          "color": "CR",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26246",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-230-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-230-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3176/M1PT3176CR_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26246",
+          "sku": "M1PT3176",
+          "color": "CREAM",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1DP3152",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/25794",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/25794",
+      "itemIds": [
+        "kr-edit-celeb-232-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1DP3152",
+      "name": "정해인 [쿨]와이드데님팬츠",
+      "amount": 89900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "L/INDIGO"
+      ],
+      "color": "L/INDIGO",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-232-bottom": "L/INDIGO"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-232-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/232.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1DP3152/M1DP3152LI_T01_1.jpg",
+          "sku": "M1DP3152",
+          "color": "LI",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25794",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-232-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-232-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1DP3152/M1DP3152LI_A01_2.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25794",
+          "sku": "M1DP3152",
+          "color": "L/INDIGO",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1PT3177",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26247",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26247",
+      "itemIds": [
+        "kr-edit-celeb-234-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1PT3177",
+      "name": "[1차 리오더] 정해인 [COUTURE]세미와이드피그먼트코튼팬츠",
+      "amount": 89900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "GREY"
+      ],
+      "color": "GREY",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-234-bottom": "GREY"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-234-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/234.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3177/M1PT3177GR_T01_1.jpg",
+          "sku": "M1PT3177",
+          "color": "GR",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26247",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-234-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-234-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3177/M1PT3177GR_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26247",
+          "sku": "M1PT3177",
+          "color": "GREY",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1PT3171",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/25835",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/25835",
+      "itemIds": [
+        "kr-edit-celeb-236-bottom"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1PT3171",
+      "name": "[1차 리오더] 정해인 [COUTURE]와이드원턱데님라이크팬츠",
+      "amount": 53900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "INDIGO"
+      ],
+      "color": "INDIGO",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-236-bottom": "INDIGO"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-236-bottom": {
+          "sourceImage": "/images/celebrity-looks-v1/236.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3171/M1PT3171IN_T01_1.jpg",
+          "sku": "M1PT3171",
+          "color": "IN",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25835",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-236-bottom": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-236-bottom.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1PT3171/M1PT3171IN_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25835",
+          "sku": "M1PT3171",
+          "color": "INDIGO",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1KT3121",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/25818",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/25818",
+      "itemIds": [
+        "kr-edit-celeb-228-top"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1KT3121",
+      "name": "[3차 리오더] 정해인 린넨라이크카라반팔니트",
+      "amount": 63900,
+      "regularAmount": 79900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "BROWN",
+        "IVORY",
+        "NAVY",
+        "PINK",
+        "SKY BLUE"
+      ],
+      "color": "IVORY",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-228-top": "IVORY"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-228-top": {
+          "sourceImage": "/images/celebrity-looks-v1/228.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1KT3121/M1KT3121IV_T01_1.jpg",
+          "sku": "M1KT3121",
+          "color": "IV",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25818",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-228-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-228-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1KT3121/M1KT3121IV_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/25818",
+          "sku": "M1KT3121",
+          "color": "IVORY",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1WS3183",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26081",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26081",
+      "itemIds": [
+        "kr-edit-celeb-232-top"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1WS3183",
+      "name": "정해인 [COUTURE]크로셰오버핏반팔셔츠",
+      "amount": 79900,
+      "regularAmount": 79900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "BLACK",
+        "WHITE"
+      ],
+      "color": "WHITE",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-232-top": "WHITE"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-232-top": {
+          "sourceImage": "/images/celebrity-looks-v1/232.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1WS3183/M1WS3183WH_T01_1.jpg",
+          "sku": "M1WS3183",
+          "color": "WH",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26081",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-232-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-232-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1WS3183/M1WS3183WH_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26081",
+          "sku": "M1WS3183",
+          "color": "WHITE",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1TS3171",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26161",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26161",
+      "itemIds": [
+        "kr-edit-celeb-234-top"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1TS3171",
+      "name": "정해인 [COUTURE]블럭배색오버핏카라티셔츠",
+      "amount": 53900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "NAVY"
+      ],
+      "color": "NAVY",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-234-top": "NAVY"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-234-top": {
+          "sourceImage": "/images/celebrity-looks-v1/234.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1TS3171/M1TS3171NA_T01_1.jpg",
+          "sku": "M1TS3171",
+          "color": "NA",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26161",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-234-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-234-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1TS3171/M1TS3171NA_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26161",
+          "sku": "M1TS3171",
+          "color": "NAVY",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1WS3171",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26207",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26207",
+      "itemIds": [
+        "kr-edit-celeb-236-top"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1WS3171",
+      "name": "정해인 [COUTURE]데님라이크오버핏반팔셔츠",
+      "amount": 89900,
+      "regularAmount": 89900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "INDIGO"
+      ],
+      "color": "INDIGO",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-236-top": "INDIGO"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-236-top": {
+          "sourceImage": "/images/celebrity-looks-v1/236.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1WS3171/M1WS3171IN_T01_2.jpg",
+          "sku": "M1WS3171",
+          "color": "IN",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26207",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-236-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-236-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1WS3171/M1WS3171IN_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26207",
+          "sku": "M1WS3171",
+          "color": "INDIGO",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    },
+    {
+      "id": "tbh-M1KT3174",
+      "store": "TBH SHOP",
+      "brand": "마인드브릿지",
+      "url": "https://tbhshop.co.kr/goods/view/26017",
+      "evidenceUrl": "https://tbhshop.co.kr/goods/view/26017",
+      "itemIds": [
+        "kr-edit-celeb-226-top"
+      ],
+      "relationship": "EXACT_STYLE",
+      "shippingAmount": null,
+      "shippingNote": "판매처 옵션·배송비 확인",
+      "sku": "M1KT3174",
+      "name": "[2차 리오더] 정해인 [COUTURE]스트라이프카라반팔니트",
+      "amount": 63900,
+      "regularAmount": 79900,
+      "listed": true,
+      "priceBasis": "공식 판매가 · 회원 등급 할인 전 · 배송비 별도",
+      "colorOptions": [
+        "IVORY",
+        "NAVY"
+      ],
+      "color": "NAVY",
+      "checkedAt": "2026-11-25T15:14:19.539301+00:00",
+      "validUntil": "2026-11-26T15:14:19.539301+00:00",
+      "difference": "원본 화보와 공식 상품 페이지의 동일 모델·자세·배경·착장 사진을 대조",
+      "itemColors": {
+        "kr-edit-celeb-226-top": "NAVY"
+      },
+      "photoEvidence": {
+        "kr-edit-celeb-226-top": {
+          "sourceImage": "/images/celebrity-looks-v1/226.jpg",
+          "imageSource": "https://product.tbhshop.co.kr/images/view/M/1/M1KT3174/M1KT3174NA_T01_1.jpg",
+          "sku": "M1KT3174",
+          "color": "NA",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26017",
+          "verification": "MANUALLY_REVIEWED_SAME_PHOTOGRAPH"
+        }
+      },
+      "itemImages": {
+        "kr-edit-celeb-226-top": {
+          "image": "/images/clothing-products-v1/kr-edit-celeb-226-top.jpg",
+          "sourceUrl": "https://product.tbhshop.co.kr/images/view/M/1/M1KT3174/M1KT3174NA_A01_1.jpg",
+          "productUrl": "https://tbhshop.co.kr/goods/view/26017",
+          "sku": "M1KT3174",
+          "color": "NAVY",
+          "colorMatched": true,
+          "kind": "MERCHANT_PRODUCT_PHOTO"
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-11-25T15:14:19.539301+00:00"
+}

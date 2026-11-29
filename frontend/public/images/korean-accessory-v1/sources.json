@@ -1,0 +1,25 @@
+[
+  {
+    "person": "man",
+    "name": "이동욱",
+    "image": "/images/korean-accessory-v1/lee-dong-wook-web.jpg",
+    "source": "https://pressroom.tissotwatches.com/tissot-prx-lee-dong-wook-special-edition/?lang=en",
+    "caption": "이동욱 · 셔츠 소매와 메탈 시계",
+    "credit": "© Tissot · 공식 프레스 사진",
+    "usage": "Local editorial reference only; public redistribution/model endorsement/provider transmission not authorized.",
+    "sha256": "a4901be24eeb2f242ae9d1cf76ab9f4ea45d8bdc61e0eed95c23d55ca3520cde",
+    "checkedAt": "2026-11-17"
+  },
+  {
+    "person": "woman",
+    "name": "한소희",
+    "image": "/images/korean-accessory-v1/han-so-hee.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20241108_Han_Sohee_for_BOUCHERON_07.jpg",
+    "caption": "한소희 · 목선에 포인트를 둔 주얼리",
+    "credit": "K-POPIT 케이팝잇 · CC BY 3.0 · 표시 크롭",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "usage": "Photographed jewelry reference, not a personal color diagnosis or endorsement; product alternatives are not the photographed necklace.",
+    "sha256": "73402e1f674fb46409fb67a02313f18506ba2dbf07b8f585a867651878e3d02e",
+    "checkedAt": "2026-11-17"
+  }
+]

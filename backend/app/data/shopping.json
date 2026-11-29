@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "currency": "KRW",
+  "scope": "CLOTHING_ITEMS",
+  "checkedAt": "2026-11-24T09:55:09+09:00",
+  "validUntil": "2026-11-25T09:55:09+09:00",
+  "basis": "판매 페이지 표시 할인가 · 개인 쿠폰·적립금 제외",
+  "products": [
+    {
+      "id": "musinsa-1618311",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 오버사이즈 블레이저",
+      "color": "네이비",
+      "url": "https://www.musinsa.com/products/1618311",
+      "itemIds": [
+        "ref-navy-jacket"
+      ],
+      "amount": 84890,
+      "regularAmount": 99900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-2149525",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "릴렉스드 베이식 블레이저",
+      "color": "라이트 베이지",
+      "url": "https://www.musinsa.com/products/2149525",
+      "itemIds": [
+        "ref-beige-jacket"
+      ],
+      "amount": 79890,
+      "regularAmount": 99900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-1222184",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "와이드 히든 밴딩 슬랙스",
+      "color": "미디엄 그레이",
+      "url": "https://www.musinsa.com/products/1222184",
+      "itemIds": [
+        "ref-tailored-pants"
+      ],
+      "amount": 32890,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-2312236",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "오버사이즈 포플린 셔츠",
+      "color": "스카이 블루",
+      "url": "https://www.musinsa.com/products/2312236",
+      "itemIds": [
+        "ref-blue-shirt",
+        "kr-edit-clean-top",
+        "kr-edit-celeb-22-bottom",
+        "kr-edit-celeb-49-top",
+        "kr-edit-celeb-224-top"
+      ],
+      "amount": 15890,
+      "regularAmount": 39900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-2602312",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "커브드 와이드 치노 팬츠",
+      "color": "크림",
+      "url": "https://www.musinsa.com/products/2602312",
+      "itemIds": [
+        "ref-white-pants"
+      ],
+      "amount": 24890,
+      "regularAmount": 49900,
+      "listed": false,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "29cm-1693943",
+      "store": "29CM",
+      "brand": "매버릭",
+      "name": "OG 데일리 무지 머슬핏 티셔츠",
+      "color": "화이트",
+      "url": "https://www.29cm.co.kr/products/1693943",
+      "itemIds": [
+        "ref-white-top"
+      ],
+      "amount": 32000,
+      "regularAmount": 38000,
+      "listed": true,
+      "shippingAmount": 3000,
+      "shippingNote": "배송비 3,000원 · 50,000원 이상 무료배송 · 도서산간 추가",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-728000",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "베이식 옥스포드 셔츠",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/728000",
+      "itemIds": [
+        "kr-edit-celeb-232-top"
+      ],
+      "amount": 24990,
+      "regularAmount": 39900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-1666442",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "와이드 데님 팬츠",
+      "color": "라이트 인디고",
+      "url": "https://www.musinsa.com/products/1666442",
+      "itemIds": [
+        "kr-edit-celeb-232-bottom",
+        "ref-light-denim",
+        "kr-edit-casual-bottom",
+        "kr-edit-natural-bottom",
+        "kr-edit-celeb-3-bottom",
+        "kr-edit-celeb-11-bottom",
+        "kr-edit-celeb-37-bottom",
+        "kr-edit-celeb-49-bottom",
+        "kr-edit-celeb-67-bottom",
+        "kr-edit-celeb-87-bottom",
+        "kr-edit-celeb-218-bottom"
+      ],
+      "amount": 29990,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 색·품목을 참고한 대체 상품입니다. 핏과 소재는 상세에서 확인하세요."
+    },
+    {
+      "id": "musinsa-3455531",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 리브드 슬림 크루 넥 니트",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/3455531",
+      "itemIds": [
+        "kr-edit-celeb-28-top",
+        "kr-edit-celeb-61-top"
+      ],
+      "amount": 26890,
+      "regularAmount": 35900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "색·품목을 참고한 대체 상품입니다. 사진 속 동일 상품이 아니며 핏과 소재가 다를 수 있습니다."
+    },
+    {
+      "id": "musinsa-5750445",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 텐셀 와이드 데님 팬츠",
+      "color": "라이트 인디고",
+      "url": "https://www.musinsa.com/products/5750445",
+      "itemIds": [
+        "kr-edit-celeb-28-bottom",
+        "kr-edit-celeb-50-bottom",
+        "kr-edit-celeb-51-bottom",
+        "kr-edit-celeb-56-bottom",
+        "kr-edit-celeb-58-bottom",
+        "kr-edit-celeb-62-bottom",
+        "kr-edit-celeb-70-bottom"
+      ],
+      "amount": 27890,
+      "regularAmount": 55900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "색·품목을 참고한 대체 상품입니다. 사진 속 동일 상품이 아니며 핏과 소재가 다를 수 있습니다."
+    },
+    {
+      "id": "musinsa-3455530",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 리브드 슬림 크루 넥 니트",
+      "color": "아이보리",
+      "url": "https://www.musinsa.com/products/3455530",
+      "itemIds": [
+        "kr-edit-celeb-23-bottom"
+      ],
+      "amount": 26890,
+      "regularAmount": 35900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "무신사 회원 무료배송 · 도서산간/비회원 별도 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "색·품목을 참고한 대체 상품입니다. 사진 속 동일 상품이 아니며 핏과 소재가 다를 수 있습니다."
+    },
+    {
+      "id": "musinsa-2731515",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 소프트 부클 리브드 크롭 가디건",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/2731515",
+      "itemIds": [
+        "kr-edit-celeb-50-top",
+        "kr-edit-celeb-62-top",
+        "kr-edit-celeb-279-top"
+      ],
+      "amount": 22460,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-3765164",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "와이드 치노 팬츠",
+      "color": "베이지",
+      "url": "https://www.musinsa.com/products/3765164",
+      "itemIds": [
+        "kr-edit-celeb-1-bottom",
+        "kr-edit-celeb-57-bottom",
+        "kr-edit-celeb-216-bottom",
+        "kr-edit-celeb-245-bottom"
+      ],
+      "amount": 43900,
+      "regularAmount": 43900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-2411268",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "쿨탠다드 릴렉스 핏 크루 넥 반팔 티셔츠",
+      "color": "네이비",
+      "url": "https://www.musinsa.com/products/2411268",
+      "itemIds": [
+        "kr-edit-celeb-1-top"
+      ],
+      "amount": 3900,
+      "regularAmount": 19900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-3041075",
+      "store": "무신사",
+      "brand": "파르티멘토",
+      "name": "클래식 크레스트 피그먼트 스웨트셔츠",
+      "color": "애쉬 핑크",
+      "url": "https://www.musinsa.com/products/3041075",
+      "itemIds": [
+        "kr-edit-celeb-87-top"
+      ],
+      "amount": 56500,
+      "regularAmount": 70700,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-912314",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "다운 푸퍼 숏 패딩 재킷",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/912314",
+      "itemIds": [
+        "kr-edit-celeb-7-top"
+      ],
+      "amount": 99990,
+      "regularAmount": 159900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-5242007",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 코튼 엑스트라 와이드 팬츠",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/5242007",
+      "itemIds": [
+        "kr-edit-celeb-6-bottom",
+        "kr-edit-celeb-46-bottom",
+        "kr-edit-celeb-266-bottom"
+      ],
+      "amount": 49900,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-947067",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "스웨트셔츠",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/947067",
+      "itemIds": [
+        "kr-edit-celeb-40-top"
+      ],
+      "amount": 16990,
+      "regularAmount": 29900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-1427451",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 베이식 크루 넥 반팔 티셔츠",
+      "color": "화이트",
+      "url": "https://www.musinsa.com/products/1427451",
+      "itemIds": [
+        "kr-edit-celeb-5-bottom",
+        "kr-edit-celeb-10-bottom",
+        "kr-edit-celeb-24-bottom"
+      ],
+      "amount": 13900,
+      "regularAmount": 13900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "reebok-1000005197",
+      "store": "리복 공식몰",
+      "brand": "리복",
+      "name": "프린트 래글런 티셔츠 (W)",
+      "color": "네이비·화이트 배색",
+      "url": "https://m.reebok.co.kr/goods/goods_view.php?goodsNo=1000005197",
+      "itemIds": [
+        "kr-edit-celeb-56-top"
+      ],
+      "amount": 29400,
+      "regularAmount": 49000,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-1555225",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "다운 푸퍼 숏 패딩 재킷",
+      "color": "더스티 크림",
+      "url": "https://www.musinsa.com/products/1555225",
+      "itemIds": [
+        "kr-edit-celeb-11-top"
+      ],
+      "amount": 143890,
+      "regularAmount": 159900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 샌드색 패딩과 다른 더스티 크림 색입니다. 밝은 중성색 패딩을 비교하는 대체 상품입니다."
+    },
+    {
+      "id": "musinsa-5205724",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "데일리 하프 발마칸 코트",
+      "color": "카키 브라운",
+      "url": "https://www.musinsa.com/products/5205724",
+      "itemIds": [
+        "kr-edit-celeb-19-top"
+      ],
+      "amount": 112990,
+      "regularAmount": 129900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 올리브 롱 코트와 다른 카키 브라운 하프 코트입니다. 길이·핏·소재가 다른 대체 상품입니다."
+    },
+    {
+      "id": "musinsa-1628942",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "미니멀 크루 넥 니트",
+      "color": "미디엄 그레이",
+      "url": "https://www.musinsa.com/products/1628942",
+      "itemIds": [
+        "kr-edit-celeb-19-bottom"
+      ],
+      "amount": 41190,
+      "regularAmount": 69900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-3696651",
+      "store": "무신사",
+      "brand": "브이투",
+      "name": "70263 빈티지코팅무스탕",
+      "color": "브라운",
+      "url": "https://www.musinsa.com/products/3696651",
+      "itemIds": [
+        "kr-edit-celeb-3-top"
+      ],
+      "amount": 84000,
+      "regularAmount": 159000,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-4209303",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "데일리 발마칸 코트",
+      "color": "헤더 브라운",
+      "url": "https://www.musinsa.com/products/4209303",
+      "itemIds": [
+        "kr-edit-celeb-217-top"
+      ],
+      "amount": 123390,
+      "regularAmount": 129900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-1224097",
+      "store": "무신사",
+      "brand": "무신사 스탠다드",
+      "name": "리얼 와이드 히든 밴딩 슬랙스",
+      "color": "네이비",
+      "url": "https://www.musinsa.com/products/1224097",
+      "itemIds": [
+        "kr-edit-celeb-217-bottom"
+      ],
+      "amount": 34390,
+      "regularAmount": 49900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-1635338",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 다운 푸퍼 숏 패딩 재킷",
+      "color": "블랙",
+      "url": "https://www.musinsa.com/products/1635338",
+      "itemIds": [
+        "kr-edit-celeb-5-top",
+        "kr-edit-celeb-10-top",
+        "kr-edit-celeb-46-top"
+      ],
+      "amount": 119890,
+      "regularAmount": 159900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-1635343",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 다운 푸퍼 숏 패딩 재킷",
+      "color": "라이트 그레이",
+      "url": "https://www.musinsa.com/products/1635343",
+      "itemIds": [
+        "kr-edit-celeb-266-top"
+      ],
+      "amount": 127890,
+      "regularAmount": 159900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 동일 제품이 아닌 품목·색 계열을 참고한 대체 상품입니다. 패턴·실루엣·소재는 달라요."
+    },
+    {
+      "id": "musinsa-5151448",
+      "store": "무신사",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 울 블렌드 부클 하프 더플 코트",
+      "color": "브라운",
+      "url": "https://www.musinsa.com/products/5151448",
+      "itemIds": [
+        "kr-edit-celeb-23-top"
+      ],
+      "amount": 119890,
+      "regularAmount": 199900,
+      "listed": true,
+      "shippingAmount": 0,
+      "shippingNote": "판매처 최종 배송비·사이즈 재고 확인",
+      "relationship": "ALTERNATIVE",
+      "difference": "사진 속 롱 코트와 다른 부클 소재 하프 더플 코트입니다. 길이·잠금 방식·실루엣이 다른 대체 상품입니다."
+    }
+  ]
+}

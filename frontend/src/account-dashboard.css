@@ -1,0 +1,126 @@
+.header-account{justify-self:end;min-height:42px;border:1px solid #ffffff28;border-radius:24px;background:transparent;color:#e5e2e8;padding:9px 19px;font-size:13px;white-space:nowrap}
+.account-dialog{width:min(560px,calc(100vw - 32px));max-height:85svh;overflow:auto;padding:30px;border:1px solid #39363e;border-radius:18px;background:#161518;color:#eeecf0;box-shadow:0 24px 100px #0009}
+.account-dialog::backdrop{background:#0009;backdrop-filter:blur(5px)}
+.account-dialog-heading{display:flex;align-items:start;justify-content:space-between;gap:20px;padding-bottom:24px;border-bottom:1px solid #ffffff18}.account-dialog-heading p{font-size:10px;letter-spacing:.13em;color:#a6a0ad;margin:0 0 12px}.account-dialog-heading h2{font-size:26px;letter-spacing:-.035em;margin:0;font-weight:550}.account-dialog-heading>button{background:none;border:0;color:#ddd8e1;font-size:28px;padding:0 5px;min-height:36px}
+.account-dialog .library-account{width:auto;max-width:none;margin:0;padding:24px 0 0;background:none;border:0}.account-dialog .library-account>p{font-size:13px;color:#b5aebc;margin:0 0 16px}.account-dialog .library-account details{padding:16px 0;border-bottom:1px solid #ffffff18}.account-dialog summary{cursor:pointer;font-size:14px}.account-dialog form{display:grid;gap:16px;padding-top:20px}.account-dialog label{display:grid;gap:8px;font-size:13px;color:#d1cbd7}.account-dialog input:not([type=checkbox]){width:100%;box-sizing:border-box;min-height:48px;background:#202024;border:1px solid #444048;border-radius:7px;color:#fff;padding:12px 14px;font-size:15px}.account-dialog button{cursor:pointer}.account-dialog .account-modes{display:flex;gap:6px;flex-wrap:wrap}.account-dialog .account-modes button{background:none;color:#b8b1bf;border:1px solid #ffffff26;border-radius:20px;padding:9px 13px;font-size:12px}.account-dialog .account-modes button[aria-pressed=true]{background:#eeebf0;color:#242126}.account-dialog form>button{background:#ebe7ee;color:#242027;border:0;border-radius:7px;min-height:48px;font-size:14px;font-weight:600}.account-dialog small{font-size:12px;line-height:1.7;color:#a49bab}.account-dialog output{display:block;overflow-wrap:anywhere;background:#252129;padding:16px;border-radius:8px;font-family:monospace;user-select:all}.account-dialog [role=alert]{color:#f1aaa9;font-size:14px;line-height:1.7}.account-dialog :focus-visible{outline:2px solid #b9a9ca;outline-offset:3px}.account-dialog button:disabled{opacity:.5;cursor:wait}
+.wardrobe-dashboard{font-family:LookbookSans,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#eceef1;margin:0 0 60px}.wardrobe-welcome{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-bottom:30px}.wardrobe-eyebrow{font-size:10px;letter-spacing:.14em;color:#a4aab3;margin:0 0 13px}.wardrobe-welcome h1{font-size:clamp(29px,3vw,42px);line-height:1.3;font-weight:550;letter-spacing:-.035em;margin:0 0 14px;overflow-wrap:anywhere}.wardrobe-welcome>div>p:last-child{font-size:14px;line-height:1.8;color:#a4abb4;margin:0}.wardrobe-welcome>.primary-button{width:auto;min-width:190px;gap:24px;font-size:14px;border-radius:7px;min-height:49px}.wardrobe-account-banner{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid #3a3f47;background:linear-gradient(110deg,#20252c,#121519);padding:22px 25px;border-radius:12px;margin-bottom:25px}.wardrobe-account-banner strong{font-size:15px;font-weight:500}.wardrobe-account-banner p{font-size:12px;line-height:1.7;color:#a4abb4;margin:7px 0 0}.wardrobe-account-banner button{background:none;border:0;color:#e1e5eb;font-size:13px;white-space:nowrap;padding:10px 0}.wardrobe-overview{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:18px;margin-bottom:52px}.wardrobe-overview>section,.wardrobe-overview>a{background:#121519;border:1px solid #ffffff12;border-radius:12px;padding:26px;min-width:0}.wardrobe-palette h2{font-size:22px;font-weight:500;margin:0 0 10px}.wardrobe-palette>p:not(.wardrobe-eyebrow){font-size:12px;color:#a0a8b3;line-height:1.8}.wardrobe-swatches{display:flex;gap:8px;margin-top:20px}.wardrobe-swatches i{width:32px;height:32px;border-radius:50%;border:1px solid #ffffff22}.wardrobe-metric{display:flex;flex-direction:column;justify-content:space-between;gap:18px;text-decoration:none;color:inherit}.wardrobe-metric>span{font-size:13px;color:#b4bbc5}.wardrobe-metric>strong{font-size:48px;line-height:1;font-weight:400;letter-spacing:-.04em}.wardrobe-metric>small{font-size:11px;color:#979faa;line-height:1.7}.wardrobe-text-button{background:none;border:0;color:#c5cbd4;font-size:13px;min-height:42px;padding:7px 0}.wardrobe-section-title{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.wardrobe-section-title h2{font-size:25px;font-weight:500;letter-spacing:-.025em;margin:0}.wardrobe-recent-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.wardrobe-recent-grid article{min-width:0}.wardrobe-recent-cover{display:block;width:100%;aspect-ratio:4/5;position:relative;overflow:hidden;border-radius:9px;padding:0;border:0;background:#1b1f25}.wardrobe-recent-cover img{width:100%;height:100%;object-fit:cover;object-position:top}.wardrobe-recent-cover>span{position:absolute;left:14px;bottom:14px;padding:6px 11px;border-radius:20px;background:#121519d9;color:#e5e8ed;font-size:11px}.wardrobe-recent-name{width:100%;display:flex;justify-content:space-between;gap:10px;background:none;border:0;text-align:left;padding:16px 0 0;color:#e8ebef;font-size:16px;line-height:1.6}.wardrobe-recent-name span{flex-shrink:0}.wardrobe-first-look{display:flex;flex-direction:column;align-items:center;text-align:center;padding:45px 20px;border:1px dashed #3b424c;background:#121519;border-radius:12px}.wardrobe-first-look>span{font-size:30px;color:#a6afbd}.wardrobe-first-look h3{font-size:19px;font-weight:500;margin:16px 0 10px}.wardrobe-first-look p{font-size:13px;line-height:1.8;color:#a0a9b5;margin:0 0 20px}.wardrobe-first-look button{border:1px solid #505966;border-radius:6px;background:#232932;color:#dfe5ed;padding:13px 20px;font-size:13px}#saved-collection{scroll-margin-top:100px}
+@media(max-width:700px){.header-account{font-size:11px;padding:7px 12px;max-width:145px;overflow:hidden;text-overflow:ellipsis}.wardrobe-welcome{align-items:start;flex-direction:column}.wardrobe-welcome>.primary-button{width:100%}.wardrobe-account-banner{align-items:start;flex-direction:column;padding:20px;gap:10px}.wardrobe-overview{grid-template-columns:1fr 1fr;gap:12px;margin-bottom:35px}.wardrobe-palette{grid-column:1/-1}.wardrobe-overview>section,.wardrobe-overview>a{padding:21px}.wardrobe-metric>strong{font-size:38px}.wardrobe-section-title{align-items:start}.wardrobe-section-title h2{font-size:21px}.wardrobe-recent-grid{grid-template-columns:1fr;gap:28px}.wardrobe-recent-grid article{display:grid;grid-template-columns:130px minmax(0,1fr);gap:0 18px}.wardrobe-recent-cover{grid-row:1/3;align-self:start}.wardrobe-recent-name{font-size:15px;padding:0;align-self:start}.wardrobe-recent-grid .saved-items{grid-column:2}.wardrobe-recent-grid .saved-garment-grid{grid-template-columns:1fr 1fr}.wardrobe-recent-grid .saved-garment-grid figure>div{height:60px}.account-dialog{padding:23px}.account-dialog-heading h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.account-dialog::backdrop{backdrop-filter:none}}
+
+.app-header .header-account{margin-left:auto}
+.account-dialog{margin:auto;box-sizing:border-box}
+
+.account-success{margin-top:20px;padding:18px;border:1px solid #72637f;border-radius:9px;background:#2b2432;display:grid;gap:14px}.account-success strong{font-size:16px;font-weight:500}.account-success button,.account-recovery-output>button{min-height:44px;padding:11px 16px;background:#ece6f1;color:#29202e;border:0;border-radius:6px;font-size:13px}.account-recovery-output{padding-top:18px}.account-recovery-output p{font-size:13px;line-height:1.8;color:#c7bbce}.account-recovery-output>button{margin-top:14px;width:100%}
+
+/* The desktop header shares the mobile navigation's three-button hierarchy. */
+@media(min-width:768px){
+ .app-header .desktop-nav{display:grid;grid-template-columns:repeat(3,114px);gap:4px;padding:5px;background:#1b191e;border:1px solid #ffffff1c;border-radius:32px;align-items:center}
+ .app-header .desktop-nav>a{display:flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;min-height:44px;padding:10px 12px;border:0;border-radius:25px;color:#aaa5b0;font-size:13px;font-weight:500;line-height:1.4;text-decoration:none;white-space:nowrap;transition:background-color .16s,color .16s}
+ .app-header .desktop-nav>a>svg{width:17px;height:17px;flex-shrink:0}
+ .app-header .desktop-nav>a[aria-current=page]{background:#ece8ef;color:#29242e;box-shadow:0 2px 5px #0002}
+ .app-header .desktop-nav>a:hover:not([aria-current]){background:#ffffff0b;color:#eeeaf1}
+ .app-header .desktop-nav>a:focus-visible{outline:2px solid #c7b8d4;outline-offset:2px}
+}
+@media(prefers-reduced-motion:reduce){.app-header .desktop-nav>a{transition:none}}
+/* The brand/account row scrolls away; only the compact acrylic navigation floats. */
+.app-header.app-header-scroll-row{position:relative;top:auto;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;transform:none;overflow:visible}
+@media(min-width:768px){
+ .app-header .desktop-nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:60;background:linear-gradient(135deg,#ffffff16,#ffffff06),#211f294d;border:1px solid #ffffff30;backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);box-shadow:inset 0 1px 0 #ffffff20,0 8px 30px #0003}
+ .app-header .desktop-nav>a[aria-current=page]{background:#f0eaf3d9;color:#29242e;box-shadow:inset 0 1px 0 #ffffffb0,0 2px 8px #0001}
+ .reduced-effects .app-header .desktop-nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#25232cee}
+}
+@media(prefers-reduced-transparency:reduce){.app-header .desktop-nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#25232cf5}}
+
+/* Match the photo selection canvas: black and charcoal surfaces, quiet grey edges. */
+.wardrobe-overview>section,.wardrobe-overview>a,.wardrobe-account-banner,.wardrobe-first-look{background:radial-gradient(ellipse at 16% 0%,#899ec425,transparent 55%),radial-gradient(ellipse at 100% 100%,#a9adb318,transparent 55%),#121519;border-color:#ffffff26;box-shadow:inset 0 1px 0 #ffffff05,0 0 0 5px #b7c7e703}
+.studio-lookbook.lookbook-profile .lookbook-filters{background:#14171bd9;border-color:#ffffff20;box-shadow:none}
+.studio-lookbook.lookbook-profile .lookbook-toolbar{border-color:#ffffff20}
+/* Keep floating navigation legible over both bright campaigns and dark photos. */
+@media(min-width:768px){
+ .app-header .desktop-nav.acrylic{grid-template-columns:repeat(3,140px);gap:6px;padding:6px;background:linear-gradient(135deg,#ffffff10,#ffffff03),rgba(19,21,26,.84);border-color:#ffffff40;backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%);box-shadow:inset 0 1px 0 #ffffff22,0 6px 24px #0005}
+ .app-header .desktop-nav.acrylic>a{min-height:46px;color:#eceef3;font-size:14px;gap:10px;text-shadow:0 1px 2px #0005}
+ .app-header .desktop-nav.acrylic>a[aria-current=page]{background:#f0edf3;color:#23252b;text-shadow:none;box-shadow:inset 0 1px 0 #fff,0 2px 8px #0002}
+ .app-header .desktop-nav.acrylic>a:hover:not([aria-current]){background:#ffffff12;color:#fff}
+ .reduced-effects .app-header .desktop-nav.acrylic{backdrop-filter:none;-webkit-backdrop-filter:none;background:#191c22}
+}
+@media(min-width:768px) and (max-width:1000px){.app-header .desktop-nav.acrylic{grid-template-columns:repeat(3,120px)}}
+@media(prefers-reduced-transparency:reduce){.app-header .desktop-nav.acrylic{backdrop-filter:none;-webkit-backdrop-filter:none;background:#191c22}}
+/* Keep header branding aligned with the page gutters, including ultrawide screens. */
+@media(min-width:768px){
+ .app-header.app-header-scroll-row{padding-inline:4vw}
+ body:has(.lh-home) .app-header.app-header-scroll-row{padding-inline:5vw}
+ .app-header.app-header-scroll-row .wordmark{margin:0;flex-shrink:0}
+}
+@media(max-width:767px){.app-header.app-header-scroll-row{padding-inline:23px}}
+/* One collection owns saved looks; keep covers and clothing readable at every width. */
+.studio-lookbook.lookbook-profile{max-width:1440px;width:100%;box-sizing:border-box}
+.lookbook-profile .wardrobe-dashboard{margin-bottom:30px}
+.lookbook-profile .lookbook-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start;gap:32px 24px}
+.lookbook-profile .archive-item{min-width:0;max-width:520px;background:#14171b;border:1px solid #ffffff16;border-radius:14px;overflow:hidden}
+.lookbook-profile .lookbook-image,.lookbook-profile .lookbook-image:has(.fashion-photo){aspect-ratio:4/5;border-radius:0}
+.lookbook-profile .lookbook-info{padding:16px 18px 8px}
+.lookbook-profile .archive-item>.saved-items{padding:0 18px 12px}
+.lookbook-profile .archive-actions{padding:12px 18px 18px;border-top:1px solid #ffffff12;justify-content:space-between}
+.lookbook-profile .saved-garment-grid{gap:10px}
+.lookbook-profile .saved-garment-grid figure>div{height:90px}
+.lookbook-profile .lookbook-filters{background:transparent!important;border:0;padding:0;box-shadow:none}
+@media(max-width:700px){.lookbook-profile .lookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.lookbook-profile .lookbook-info{padding:12px 10px 6px}.lookbook-profile .archive-item>.saved-items{padding:0 10px 10px}.lookbook-profile .archive-actions{padding:10px;gap:10px}.lookbook-profile .saved-garment-grid figure>div{height:60px}}
+@media(max-width:420px){.lookbook-profile .lookbook-grid{grid-template-columns:1fr}.lookbook-profile .saved-garment-grid figure>div{height:90px}}
+
+/* Keep the archive card in normal document flow, after legacy page styles. */
+.studio-lookbook.lookbook-profile .lookbook-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;align-items:start}
+.studio-lookbook.lookbook-profile .archive-item{display:flex;flex-direction:column;max-width:none;height:auto;min-height:0;align-self:start}
+.studio-lookbook.lookbook-profile .lookbook-card{height:auto;min-height:0;flex:none;padding:0;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.studio-lookbook.lookbook-profile .lookbook-open{display:block;height:auto;min-height:0;border:0;border-radius:0;background:transparent}
+.studio-lookbook.lookbook-profile .lookbook-info{padding:18px 20px 12px}
+.studio-lookbook.lookbook-profile .lookbook-info h2{padding-right:26px;overflow-wrap:anywhere}
+.studio-lookbook.lookbook-profile .delete-lookbook{right:14px;bottom:12px;width:32px;height:32px}
+.studio-lookbook.lookbook-profile .archive-item>.saved-items{margin:0;padding:4px 20px 14px}
+.studio-lookbook.lookbook-profile .saved-items.is-compact .saved-garment-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.studio-lookbook.lookbook-profile .archive-actions{margin:0;padding:14px 20px;min-height:0;gap:12px;flex-wrap:wrap;border-top:1px solid #ffffff14}
+.studio-lookbook.lookbook-profile .archive-actions button{min-height:34px;padding:0;line-height:1.5}
+@media(max-width:700px){.studio-lookbook.lookbook-profile .lookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.studio-lookbook.lookbook-profile .lookbook-info{padding:14px 12px 10px}.studio-lookbook.lookbook-profile .archive-item>.saved-items{padding:4px 12px 12px}.studio-lookbook.lookbook-profile .archive-actions{padding:10px 12px}}
+@media(max-width:440px){.studio-lookbook.lookbook-profile .lookbook-grid{grid-template-columns:1fr}}
+
+.lookbook-profile .lookbook-season-filters.acrylic{display:inline-grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;width:min(100%,640px);box-sizing:border-box;margin:4px 0 28px;padding:6px;border:1px solid #ffffff40;border-radius:36px;background:linear-gradient(135deg,#ffffff10,#ffffff03),rgba(19,21,26,.84);backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%);box-shadow:inset 0 1px 0 #ffffff22,0 6px 24px #0005}
+.lookbook-season-filters .selection-chip{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:46px;padding:10px 8px;border:0;border-radius:28px;background:transparent;color:#bdbdc7;font-size:14px;white-space:nowrap;transition:background-color .18s,color .18s,box-shadow .18s}
+.lookbook-season-filters .selection-chip.selected{background:#f0edf3;color:#23252b;box-shadow:inset 0 1px 0 #fff,0 2px 8px #0002}
+.lookbook-season-filters .selection-chip:hover:not(.selected){background:#ffffff12;color:#fff}
+.lookbook-season-filters .selection-chip:focus-visible{outline:2px solid #c7b8d4;outline-offset:2px}
+.lookbook-style-classification{margin:-8px 0 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.lookbook-classification-label{font-size:12px;color:#a5a3ae;white-space:nowrap}
+.lookbook-style-filters{display:flex;gap:8px;flex-wrap:wrap}
+.lookbook-style-filters .selection-chip{gap:8px;min-height:38px;padding:8px 14px;background:#ffffff05;border-color:#ffffff20;font-size:12px}
+.lookbook-style-filters .selection-chip.selected{background:#ece8ef;color:#29242e;border-color:#ece8ef}
+.style-filter-count{font-size:10px;opacity:.65;font-variant-numeric:tabular-nums}
+.lookbook-filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:100%;box-sizing:border-box;margin:4px 0 28px}
+.lookbook-profile .lookbook-filter-row .lookbook-season-filters.acrylic{flex:0 1 560px;width:560px;max-width:100%;margin:0}
+.lookbook-filter-row .lookbook-style-classification{flex:0 1 auto;margin:0;padding:6px 6px 6px 14px;gap:10px;min-height:60px;box-sizing:border-box;max-width:100%;border:1px solid #ffffff30;border-radius:36px;background:linear-gradient(135deg,#ffffff0c,#ffffff03),rgba(19,21,26,.84);backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%);box-shadow:inset 0 1px 0 #ffffff18,0 6px 20px #0003}
+.lookbook-filter-row .lookbook-style-filters{gap:4px}
+.lookbook-filter-row .lookbook-style-filters .selection-chip{min-height:46px;padding:10px 14px;border:0;border-radius:28px;background:transparent;font-size:13px}
+.lookbook-filter-row .lookbook-style-filters .selection-chip.selected{background:#f0edf3;color:#23252b;box-shadow:inset 0 1px 0 #fff,0 2px 8px #0002}
+.lookbook-filter-row .selection-chip>svg{display:none}
+.lookbook-style-dropdown{position:relative;flex:0 0 auto;margin-left:auto;color:#e5e3ea}
+.lookbook-style-dropdown>summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:60px;box-sizing:border-box;padding:14px 22px;cursor:pointer;list-style:none;border:1px solid #ffffff30;border-radius:32px;background:linear-gradient(135deg,#ffffff0c,#ffffff03),rgba(19,21,26,.9);box-shadow:inset 0 1px 0 #ffffff18,0 6px 20px #0003;font-size:13px}
+.lookbook-style-dropdown>summary::-webkit-details-marker{display:none}
+.lookbook-style-dropdown>summary>span{font-size:20px;line-height:1;color:#aaa8b4;transition:transform .18s}
+.lookbook-style-dropdown[open]>summary>span{transform:rotate(180deg)}
+.lookbook-style-menu{position:absolute;top:calc(100% + 8px);right:0;z-index:20;width:210px;max-width:calc(100vw - 48px);max-height:320px;overflow:auto;padding:6px;border:1px solid #ffffff30;border-radius:16px;background:#202227f5;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 12px 30px #0006}
+.lookbook-style-menu>button{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;min-height:42px;padding:10px 12px;border:0;border-radius:10px;background:transparent;color:#c2c0ca;text-align:left;font-size:13px}
+.lookbook-style-menu>button:hover{background:#ffffff0d;color:#fff}
+.lookbook-style-menu>button[aria-pressed=true]{background:#eeebf2;color:#23252b}
+.lookbook-style-menu>button>span{opacity:.6;font-size:11px}
+.lookbook-style-dropdown>summary:focus-visible,.lookbook-style-menu>button:focus-visible{outline:2px solid #c7b8d4;outline-offset:2px}
+@media(max-width:760px){.lookbook-filter-row{gap:10px;width:100%}.lookbook-profile .lookbook-filter-row .lookbook-season-filters.acrylic{flex-basis:100%;width:100%}.lookbook-filter-row .lookbook-style-classification{width:fit-content}}
+@media(max-width:520px){.lookbook-profile .lookbook-season-filters.acrylic{gap:2px;padding:4px}.lookbook-season-filters .selection-chip{font-size:11px;min-height:42px;padding:8px 3px;gap:3px}.lookbook-season-filters .selection-chip svg{width:12px;height:12px}}
+@media(prefers-reduced-transparency:reduce){.lookbook-profile .lookbook-season-filters.acrylic{backdrop-filter:none;-webkit-backdrop-filter:none;background:#191c22}}
+@media(prefers-reduced-transparency:reduce){.lookbook-filter-row .lookbook-style-classification{backdrop-filter:none;-webkit-backdrop-filter:none;background:#191c22}}
+
+/* Keep workflow navigation anchored to the viewport in its own header row. */
+.app-header.app-header-scroll-row.app-header-pinned{position:fixed;inset:0 0 auto;top:0;width:100%;z-index:60;background:#090a0cf5;box-sizing:border-box}
+.app-shell:has(>.app-header-pinned){padding-top:68px}
+@media(min-width:768px){
+ .app-header.app-header-scroll-row.app-header-pinned{height:76px}
+ .app-header-pinned .desktop-nav.acrylic{position:absolute;top:8px;left:50%;transform:translateX(-50%)}
+ .app-shell:has(>.app-header-pinned){padding-top:76px}
+}

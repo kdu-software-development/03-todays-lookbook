@@ -1,0 +1,481 @@
+{
+  "license": "https://www.pexels.com/license/",
+  "verifiedAt": "2026-11-06",
+  "purpose": "실제 모델의 스타일 참고. 모델의 퍼스널 컬러 진단·내 사진 적용 결과·상품 협업 아님",
+  "references": [
+    {
+      "image": "/images/real-models-v1/16961217.jpg",
+      "source": "https://www.pexels.com/photo/16961217/",
+      "caption": "밝은 피부 표현과 얇은 아이라인",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/18719180.jpg",
+      "source": "https://www.pexels.com/photo/18719180/",
+      "caption": "밝은 베이지 블론드",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/6143508.jpg",
+      "source": "https://www.pexels.com/photo/6143508/",
+      "caption": "가벼운 투명 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/19288669.jpg",
+      "source": "https://www.pexels.com/photo/19288669/",
+      "caption": "작은 골드 플라워 체인",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/16534353.jpg",
+      "source": "https://www.pexels.com/photo/16534353/",
+      "caption": "따뜻한 음영과 로즈 립",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/5468726.jpg",
+      "source": "https://www.pexels.com/photo/5468726/",
+      "caption": "선명한 레드 립 포인트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/1943621.jpg",
+      "source": "https://www.pexels.com/photo/1943621/",
+      "caption": "얇은 골드 톤의 둥근 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15785518.jpg",
+      "source": "https://www.pexels.com/photo/15785518/",
+      "caption": "작은 골드 후프",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/8827751.jpg",
+      "source": "https://www.pexels.com/photo/8827751/",
+      "caption": "매트한 골드 이어링",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/17927891.jpg",
+      "source": "https://www.pexels.com/photo/17927891/",
+      "caption": "따뜻한 브라운 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/10512882.jpg",
+      "source": "https://www.pexels.com/photo/10512882/",
+      "caption": "밝은 헤어와 또렷한 메이크업",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/6371770.jpg",
+      "source": "https://www.pexels.com/photo/6371770/",
+      "caption": "립 포인트를 더한 에디토리얼",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/28411080.jpg",
+      "source": "https://www.pexels.com/photo/28411080/",
+      "caption": "밝은 컬러 프레임과 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/38740204.jpg",
+      "source": "https://www.pexels.com/photo/38740204/",
+      "caption": "짧고 선명한 헤어 실루엣",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/32787093.jpg",
+      "source": "https://www.pexels.com/photo/32787093/",
+      "caption": "차가운 아이 메이크업 포인트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/13562208.jpg",
+      "source": "https://www.pexels.com/photo/13562208/",
+      "caption": "얇은 실버 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/5353148.jpg",
+      "source": "https://www.pexels.com/photo/5353148/",
+      "caption": "가벼운 펄 드롭 이어링",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/32211350.jpg",
+      "source": "https://www.pexels.com/photo/32211350/",
+      "caption": "얇고 부드러운 브라운 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/16587280.jpg",
+      "source": "https://www.pexels.com/photo/16587280/",
+      "caption": "쿨 메탈 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/12571865.jpg",
+      "source": "https://www.pexels.com/photo/12571865/",
+      "caption": "또렷한 아이 메이크업",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/33242318.jpg",
+      "source": "https://www.pexels.com/photo/33242318/",
+      "caption": "부드러운 립과 또렷한 눈매",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/1208015.jpg",
+      "source": "https://www.pexels.com/photo/1208015/",
+      "caption": "가느다란 라운드 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/19660929.jpg",
+      "source": "https://www.pexels.com/photo/19660929/",
+      "caption": "윤기 있는 블랙 헤어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/20867441.jpg",
+      "source": "https://www.pexels.com/photo/20867441/",
+      "caption": "옅은 립과 자연스러운 피부 표현",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/16684959.jpg",
+      "source": "https://www.pexels.com/photo/16684959/",
+      "caption": "가는 실버 체인의 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/12854003.jpg",
+      "source": "https://www.pexels.com/photo/12854003/",
+      "caption": "가벼운 골드 목걸이",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15921357.jpg",
+      "source": "https://www.pexels.com/photo/15921357/",
+      "caption": "브라운 프레임과 부드러운 패턴",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/33727847.jpg",
+      "source": "https://www.pexels.com/photo/33727847/",
+      "caption": "깊은 립과 웜 음영",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/33729737.jpg",
+      "source": "https://www.pexels.com/photo/33729737/",
+      "caption": "브라운 립의 깊이",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/4985456.jpg",
+      "source": "https://www.pexels.com/photo/4985456/",
+      "caption": "짙은 토터스 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/10507114.jpg",
+      "source": "https://www.pexels.com/photo/10507114/",
+      "caption": "따뜻한 골드 브라운 쇼트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/16883874.jpg",
+      "source": "https://www.pexels.com/photo/16883874/",
+      "caption": "볼륨 있는 브라운 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/18109849.jpg",
+      "source": "https://www.pexels.com/photo/18109849/",
+      "caption": "깊은 눈매와 매트 립",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/29600844.jpg",
+      "source": "https://www.pexels.com/photo/29600844/",
+      "caption": "딥 브라운 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/7411261.jpg",
+      "source": "https://www.pexels.com/photo/7411261/",
+      "caption": "깊이 있는 골드 스테이트먼트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/20861525.jpg",
+      "source": "https://www.pexels.com/photo/20861525/",
+      "caption": "선명한 블랙 스트레이트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/13473948.jpg",
+      "source": "https://www.pexels.com/photo/13473948/",
+      "caption": "다크 프레임의 또렷한 윤곽",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/21424446.jpg",
+      "source": "https://www.pexels.com/photo/21424446/",
+      "caption": "블랙 위의 실버 체인",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/14041407.jpg",
+      "source": "https://www.pexels.com/photo/14041407/",
+      "caption": "또렷한 다크 브레이드",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/10695751.jpg",
+      "source": "https://www.pexels.com/photo/10695751/",
+      "caption": "차가운 메탈 프레임",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/9430435.jpg",
+      "source": "https://www.pexels.com/photo/9430435/",
+      "caption": "입체적인 실버 이어링",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/37381695.jpg",
+      "source": "https://www.pexels.com/photo/37381695/",
+      "caption": "검은 프레임의 선명한 대비",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/2869056.jpg",
+      "source": "https://www.pexels.com/photo/2869056/",
+      "caption": "큰 실버 후프의 선명한 윤곽",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/23877677.jpg",
+      "source": "https://www.pexels.com/photo/23877677/",
+      "caption": "선명한 눈매의 스튜디오 메이크업",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/31162749.jpg",
+      "source": "https://www.pexels.com/photo/31162749/",
+      "caption": "두께 있는 프레임과 또렷한 포인트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/27308771.jpg",
+      "source": "https://www.pexels.com/photo/27308771/",
+      "caption": "빛나는 실버 스터드 이어링",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/style-references-v1/man-white.jpg",
+      "source": "https://www.pexels.com/photo/9759713/",
+      "caption": "화이트 티와 밝은 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/3754247.jpg",
+      "source": "https://www.pexels.com/photo/3754247/",
+      "caption": "웜 베이지 니트와 짙은 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/9154684.jpg",
+      "source": "https://www.pexels.com/photo/9154684/",
+      "caption": "밝은 베이지 셋업",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/34630141.jpg",
+      "source": "https://www.pexels.com/photo/34630141/",
+      "caption": "맑은 핑크 셔츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/35414999.jpg",
+      "source": "https://www.pexels.com/photo/35414999/",
+      "caption": "파스텔 핑크 셔츠와 그레이 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/9637777.jpg",
+      "source": "https://www.pexels.com/photo/9637777/",
+      "caption": "라이트 블루 셔츠와 화이트 쇼츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/color-references-v1/summer-man.jpg",
+      "source": "https://www.pexels.com/photo/6626906/",
+      "caption": "더스티 블루 니트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/style-references-v1/man-knit.jpg",
+      "source": "https://www.pexels.com/photo/9097433/",
+      "caption": "그레이 니트와 연한 데님",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/10679231.jpg",
+      "source": "https://www.pexels.com/photo/10679231/",
+      "caption": "베이지 재킷의 부드러운 질감",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/color-references-v1/autumn-man.jpg",
+      "source": "https://www.pexels.com/photo/11661985/",
+      "caption": "브라운 재킷의 깊이",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15037535.jpg",
+      "source": "https://www.pexels.com/photo/15037535/",
+      "caption": "따뜻한 브라운 재킷",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/5534275.jpg",
+      "source": "https://www.pexels.com/photo/5534275/",
+      "caption": "딥 브라운 재킷과 짙은 이너",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15442084.jpg",
+      "source": "https://www.pexels.com/photo/15442084/",
+      "caption": "깊은 네이비 수트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/33072464.jpg",
+      "source": "https://www.pexels.com/photo/33072464/",
+      "caption": "화이트 이너와 블랙 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/5899224.jpg",
+      "source": "https://www.pexels.com/photo/5899224/",
+      "caption": "블랙·화이트 스트라이프",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15996729.jpg",
+      "source": "https://www.pexels.com/photo/15996729/",
+      "caption": "선명한 레드 셔츠와 블루 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/36913453.jpg",
+      "source": "https://www.pexels.com/photo/36913453/",
+      "caption": "연한 핑크와 화이트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/color-references-v1/warm-woman.jpg",
+      "source": "https://www.pexels.com/photo/12533153/",
+      "caption": "샌드 셋업의 따뜻한 연결",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/36442158.jpg",
+      "source": "https://www.pexels.com/photo/36442158/",
+      "caption": "따뜻한 레드와 크림의 조합",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/33045461.jpg",
+      "source": "https://www.pexels.com/photo/33045461/",
+      "caption": "선명한 레드 셋업",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/30542918.jpg",
+      "source": "https://www.pexels.com/photo/30542918/",
+      "caption": "밝은 라벤더 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/style-references-v1/woman-cardigan.jpg",
+      "source": "https://www.pexels.com/photo/20865302/",
+      "caption": "페일 블루 셔츠와 밝은 이너",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/36038425.jpg",
+      "source": "https://www.pexels.com/photo/36038425/",
+      "caption": "부드러운 라벤더 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/15221675.jpg",
+      "source": "https://www.pexels.com/photo/15221675/",
+      "caption": "부드러운 그레이 원톤",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/14330775.jpg",
+      "source": "https://www.pexels.com/photo/14330775/",
+      "caption": "베이지 코트와 밝은 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/17048864.jpg",
+      "source": "https://www.pexels.com/photo/17048864/",
+      "caption": "따뜻한 오렌지 니트",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/30178930.jpg",
+      "source": "https://www.pexels.com/photo/30178930/",
+      "caption": "오렌지 레이어와 골드빛 팬츠",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/31346192.jpg",
+      "source": "https://www.pexels.com/photo/31346192/",
+      "caption": "깊은 버건디 아우터",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/19298476.jpg",
+      "source": "https://www.pexels.com/photo/19298476/",
+      "caption": "딥 와인과 블랙",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/34052918.jpg",
+      "source": "https://www.pexels.com/photo/34052918/",
+      "caption": "쿨 블루의 원톤 조합",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/style-references-v1/woman-tailored.jpg",
+      "source": "https://www.pexels.com/photo/18709016/",
+      "caption": "네이비와 화이트의 대비",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/real-models-v1/6784874.jpg",
+      "source": "https://www.pexels.com/photo/6784874/",
+      "caption": "선명한 레드와 밝은 대비",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    },
+    {
+      "image": "/images/style-references-v1/man-tailored.jpg",
+      "source": "https://www.pexels.com/photo/35209603/",
+      "caption": "밝은 베이지 재킷의 레이어",
+      "note": "실제 촬영 사진 · 모델의 퍼스널 컬러 진단이 아닌 스타일 참고"
+    }
+  ]
+}

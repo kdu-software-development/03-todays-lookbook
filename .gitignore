@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+backend/instance/
+*.sqlite3
+*.sqlite3-*
+.vscode/
+.DS_Store
+!backend/app/data/beauty-catalog.sqlite3

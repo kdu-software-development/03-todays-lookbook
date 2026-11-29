@@ -1,0 +1,24 @@
+{
+  "products": 231,
+  "recommendableProducts": 118,
+  "options": 175,
+  "activeOptions": 173,
+  "slots": {
+    "accessory": 34,
+    "base": 31,
+    "blush": 9,
+    "brow": 3,
+    "eye": 14,
+    "hairColor": 4,
+    "hairProduct": 36,
+    "lip": 44
+  },
+  "reference": {
+    "man": 19,
+    "woman": 119,
+    "unisex": 35
+  },
+  "coverage": "RESEARCHED_SUBSET_NOT_FULL_STORE",
+  "checkedAt": "2026-11-24",
+  "imageFailures": []
+}

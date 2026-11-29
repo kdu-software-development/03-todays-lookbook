@@ -1,0 +1,11 @@
+[
+  {
+    "id": "pinkage-color-chart",
+    "source": "https://www.pinkage.co.kr/shop/shopdetail.html?branduid=9473",
+    "imageSource": "https://pinkagewig.img18.kr/site/color.png",
+    "image": "/images/hair-reference-v1/pinkage-color-chart.png",
+    "sha256": "6c912f8bbafb5c21d9b7d4b0dede787d457c57330cffb273f1837a825c89bb36",
+    "checkedAt": "2026-11-23",
+    "usage": "Official wig-fiber color chart. Local development reference only; redistribution/publication and provider transmission rights not verified. Original unchanged. CSS viewport shows reviewed labeled tiles. Not actual dyed human hair."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hera-gloss-0",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://pdpgenerator-cdn.amorepacific.com/gen/assets/LCYqttOBoISr.jpg",
+    "image": "/images/beauty-detail-v2/hera-gloss-0.jpg",
+    "sha256": "f157db0d57bacd7064ab947bbb3564dcc8f9fd45fac892de9790ed7d679e7da0",
+    "usage": "Official detail reference. Local preview only; redistribution rights unverified. Not user virtual makeup."
+  },
+  {
+    "id": "hera-gloss-1",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://pdpgenerator-cdn.amorepacific.com/gen/assets/esjjExnKIMVo.jpg",
+    "image": "/images/beauty-detail-v2/hera-gloss-1.jpg",
+    "sha256": "eae4257690cf1c6dcf952f98d29d6904f0b3ca68a7882517f496b5ec6e00f932",
+    "usage": "Official detail reference. Local preview only; redistribution rights unverified. Not user virtual makeup."
+  },
+  {
+    "id": "hera-gloss-2",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://pdpgenerator-cdn.amorepacific.com/gen/assets/VRqPRljUA71F.jpg",
+    "image": "/images/beauty-detail-v2/hera-gloss-2.jpg",
+    "sha256": "0d758dd4c20903b4e691d9896776eb5c003c7107129fab6f2b104742203ce9ed",
+    "usage": "Official detail reference. Local preview only; redistribution rights unverified. Not user virtual makeup."
+  },
+  {
+    "id": "hera-detail-001",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://hera.com/web/product_detail/SENSUAL%20NUDE%20GLOSS/prod-img001_001.jpg",
+    "image": "/images/beauty-detail-v2/hera-detail-001.jpg",
+    "sha256": "27a75129a8cfba56e5637218b1a1cdb7dd776020309aa3a206a171fd73cde28f",
+    "usage": "Official detail reference, unchanged. Local preview only. Not the selected user makeup color or virtual application."
+  },
+  {
+    "id": "hera-detail-002",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://hera.com/web/product_detail/SENSUAL%20NUDE%20GLOSS/prod-img001_002.jpg",
+    "image": "/images/beauty-detail-v2/hera-detail-002.jpg",
+    "sha256": "be3a051a8ef7a2a3f1b3098174e7ab843595751eeb1993c9a0047d7343a74379",
+    "usage": "Official detail reference, unchanged. Local preview only. Not the selected user makeup color or virtual application."
+  },
+  {
+    "id": "hera-detail-003",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "imageSource": "https://hera.com/web/product_detail/SENSUAL%20NUDE%20GLOSS/prod-img001_003.jpg",
+    "image": "/images/beauty-detail-v2/hera-detail-003.jpg",
+    "sha256": "ee145aa6b8c8e87c35d08785f67fadd4b17647b7717d8690dda9e8425b79097a",
+    "usage": "Official detail reference, unchanged. Local preview only. Not the selected user makeup color or virtual application."
+  }
+]

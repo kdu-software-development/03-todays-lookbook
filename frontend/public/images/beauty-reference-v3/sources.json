@@ -1,0 +1,178 @@
+[
+  {
+    "image": "hello-bubble-1.jpg",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/products/111310000986/111310000986_01.jpg",
+    "sha256": "b8216d661c95c95849b82926a9057d44a366bb8778c0a2a649ae0027ad920150",
+    "usage": "Official product reference for local preview. Not user dye simulation. Redistribution rights unverified."
+  },
+  {
+    "image": "hello-bubble-2.jpg",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/products/111310000986/111310000986_02.jpg",
+    "sha256": "8a594e044d76f62ef73466345e8b929303387503c48ad833e713c93e9f5ad070",
+    "usage": "Official product reference for local preview. Not user dye simulation. Redistribution rights unverified."
+  },
+  {
+    "image": "hello-bubble-3.jpg",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/products/111310000986/111310000986_03.jpg",
+    "sha256": "b19d4be3bf6b98f876b33d8f308700aeb41bf0daa3dba0bc5741609826fb85a4",
+    "usage": "Official product reference for local preview. Not user dye simulation. Redistribution rights unverified."
+  },
+  {
+    "image": "hello-bubble-4.jpg",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/products/111310000986/111310000986_04.jpg",
+    "sha256": "99a38a72bc26499e2bfc062a3d683d78374c14fc5e6e174ff94f6693f3b20795",
+    "usage": "Official product reference for local preview. Not user dye simulation. Redistribution rights unverified."
+  },
+  {
+    "image": "hair-111316570.png",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/unitproducts/111316570/111316570_01.png",
+    "sha256": "501992fa6cee6ef2a93c9ccac719f87d9ba2543a9ab2a443048ad65f84af0376",
+    "usage": "Actual official shade reference; approximate comparison to AI color direction, not exact matching or user dye result. Local preview only."
+  },
+  {
+    "image": "hair-111316571.png",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/unitproducts/111316571/111316571_01.png",
+    "sha256": "1b2e02523e33fe60e1a86b6acb175a2de7cf8c53d927a9799c77d448276d4e36",
+    "usage": "Actual official shade reference; approximate comparison to AI color direction, not exact matching or user dye result. Local preview only."
+  },
+  {
+    "image": "hair-111316572.png",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/unitproducts/111316572/111316572_01.png",
+    "sha256": "235b13bab7a97c69f8acf9da937707cf1f7db77a4c4e0edf079efe02b87cc2cb",
+    "usage": "Actual official shade reference; approximate comparison to AI color direction, not exact matching or user dye result. Local preview only."
+  },
+  {
+    "image": "hair-111316573.png",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/unitproducts/111316573/111316573_01.png",
+    "sha256": "3ad7bb9c90e01653eedb731728ac602781f55ef4e557fc0dafab69d95ac7dad8",
+    "usage": "Actual official shade reference; approximate comparison to AI color direction, not exact matching or user dye result. Local preview only."
+  },
+  {
+    "image": "hair-111316575.png",
+    "source": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=62112",
+    "imageSource": "https://images-kr.amoremall.com/unitproducts/111316575/111316575_01.png",
+    "sha256": "9b225069ef15d6a883ed67c4f922156cf26364ec20193976f53e44c940c32a4e",
+    "usage": "Actual official shade reference; approximate comparison to AI color direction, not exact matching or user dye result. Local preview only."
+  },
+  {
+    "image": "hera-102-product.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "102",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "0cf1a918cd7c74503dde32ecddcc1743a5b789ee928130fed088ad30fa6a97f3"
+  },
+  {
+    "image": "hera-102-texture.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "102",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "f5a1f48eb2540b45315fde7bb48745cfa31c236d1d2103c5b295e3bb34bf4821"
+  },
+  {
+    "image": "hera-415-product.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "415",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "9af0ac74971ecc6626907b8b0eeeb6b77ddf8a5157ec60c75b905da64e06064c"
+  },
+  {
+    "image": "hera-415-texture.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "415",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "1306fd61e94365f54b51b9bf14f54c8f2073c31860f15a04c5a0df0ce68164f0"
+  },
+  {
+    "image": "hera-370-product.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "370",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "e8a391b225026fcb1c4596ab31e37309c76a13cd92c0f493557fe4af36ce54cf"
+  },
+  {
+    "image": "hera-370-texture.jpg",
+    "source": "https://hera.com/product/센슈얼-누드-글로스/159/",
+    "shade": "370",
+    "usage": "Observed official shade reference, local preview only; no virtual application or exact generic shade match.",
+    "sha256": "e62a701be7e835da4d268e73e63ee7b72aa77df6b595da82a099a3d13af500e3"
+  },
+  {
+    "image": "hera-blush-204-product.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img002_001.jpg?v=20261123%2017:13:06",
+    "shade": "204",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "46f011b33ebbb3bfc2f03f3f8d6ded7b96a92d0d0115e43bb808ba043e733b77"
+  },
+  {
+    "image": "hera-blush-204-texture.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img002_002.jpg?v=20261123%2017:13:06",
+    "shade": "204",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "9c5203aa87c858273f889c10978a0e57f08c5166fe78c3e991ed9b9cefaf8417"
+  },
+  {
+    "image": "hera-blush-441-product.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img006_001.jpg?v=20261123%2017:13:06",
+    "shade": "441",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "e7b906c453ed875d588f778454ce7da5d3e0e68bc4efc6841b3d5d590ca4e9db"
+  },
+  {
+    "image": "hera-blush-441-texture.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img006_002.jpg?v=20261123%2017:13:06",
+    "shade": "441",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "54e8ee53659fa01e237db00d9139446761c2bc4184b2cc7c66838ecadf97e4a2"
+  },
+  {
+    "image": "hera-blush-456-product.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img003_001.jpg?v=20261123%2017:13:06",
+    "shade": "456",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "b8ed107fea4e72938ddc6bf79ac7338b52a31e25934879694b3416880dd02723"
+  },
+  {
+    "image": "hera-blush-456-texture.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img003_002.jpg?v=20261123%2017:13:06",
+    "shade": "456",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "4cd299c02091b3fff69a49759150b76a27e669ffa00ae6b48f8ec2915962a49f"
+  },
+  {
+    "image": "hera-blush-380-product.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img005_001.jpg?v=20261123%2017:13:06",
+    "shade": "380",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "b4236866c985eab9f843760ad7ca91b40623ffea6dbcf4be4dad85759a948a11"
+  },
+  {
+    "image": "hera-blush-380-texture.jpg",
+    "source": "https://www.hera.com/product/블러쉬/179/",
+    "imageSource": "https://www.hera.com/web/product_detail/HERA%20BLUSH/prod-img005_002.jpg?v=20261123%2017:13:06",
+    "shade": "380",
+    "usage": "Official shade example, not exact matching to generic AI shade or user application. Local only.",
+    "sha256": "005d1d77d0dc34904ab8815d352b0d299e872173154d1943cc6f783ea10a2c1b"
+  },
+  {
+    "file": "hera-eye-01.png",
+    "source": "https://www.hera.com/product/쿼드-아이-컬러/160/",
+    "asset": "https://images-kr.amoremall.com/unitproducts/111572116/111572116_01.png",
+    "usage": "Warm palette family example only; not an exact match for generic eye color advice",
+    "sha256": "1c59e0c2a6013085f6095a491e9507a407c184782dd538a04e682c373072b862"
+  }
+]

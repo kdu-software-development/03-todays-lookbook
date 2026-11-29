@@ -1,0 +1,17 @@
+**/.git
+**/node_modules
+**/.venv
+**/dist
+**/.vite
+**/__pycache__
+**/.env
+**/.env.*
+!**/.env.example
+**/instance
+**/*.sqlite3*
+!backend/app/data/beauty-catalog.sqlite3
+**/*.log
+**/*.zip
+docs
+demo
+tmp-*

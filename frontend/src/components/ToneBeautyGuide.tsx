@@ -1,0 +1,33 @@
+import {useState} from 'react'
+import {toneFor} from '../data/tones'
+import {beautyPlan} from '../data/beautyPlan'
+import {hairProductOptions,baseOptions,browOptions,hairOptions,lipOptions,blushOptions,eyeOptions,glassesOptions,accessoryOptions} from '../data/curation'
+import {selectBeautyProducts,beautyProductReason} from '../data/beautyCatalog'
+import {beautyProductCards,checkedBeautyPrices} from '../data/beautyProductCards'
+import {wearingSeasonLabels} from '../data/wearingSeasons'
+import type {BeautyContext} from '../data/beautyCatalog'
+import type {ColorProfile} from '../types/studio'
+import type {Season} from '../types/lookbook'
+import type {LookDraft} from '../data/curation'
+export function ToneBeautyGuide({context={},profile,toneId,season,wearingSeason,category,untyped,choices,onChoose}:{context?:BeautyContext;profile?:ColorProfile;toneId?:import('../data/tones').ToneId;season:Season;wearingSeason?:Season;category:number;untyped:boolean;choices:Partial<LookDraft>;onChoose:(v:Partial<LookDraft>)=>void}){
+ const tone=toneFor(profile?.tone??toneId),personalSeason=tone?.season??profile?.season??season
+ const plan=beautyPlan(personalSeason,wearingSeason,category)
+ const direction=tone?([tone.hair,tone.makeup,tone.glasses,tone.accessory][category]):({spring:['따뜻한 브라운','맑은 피치와 코럴','샴페인 골드·브라운','가벼운 골드 포인트'],summer:['부드러운 애쉬 브라운','차분한 로즈와 쿨 베이지','실버·투명 그레이','은은한 실버 포인트'],autumn:['깊은 초콜릿 브라운','브릭과 테라코타','골드·앰버 브라운','차분한 골드 포인트'],winter:['또렷한 블랙','베리와 선명한 음영','실버·블랙','광택 있는 실버']}[personalSeason][category])
+ const male=context.reference==='man'
+ const [makeupMode,setMakeupMode]=useState<'colour'|'base'>('colour')
+ const candidateKey=[context.reference,personalSeason,tone?.id,category,wearingSeason,context.style,...(context.outfitNames??[]),makeupMode].join('|')
+ const [alternative,setAlternative]=useState({key:'',page:0})
+ const page=alternative.key===candidateKey?alternative.page:0
+ const matchingContext={...context,variant:page,makeupMode}
+ const hasAlternatives=category!==2&&selectBeautyProducts(personalSeason,tone?.id,category,{...matchingContext,variant:page+1}).length>0
+
+ const cards=category!==2?selectBeautyProducts(personalSeason,tone?.id,category,matchingContext).map(p=>({id:p.id,slot:p.slot,label:({hairColor:'염색 컬러',hairProduct:'헤어 제품',base:'베이스',brow:'브로우',lip:'립',blush:'치크',eye:'아이섀도',accessory:'소품'})[p.slot],name:p.line,brand:p.brand+' · 올리브영',product:p.shade,image:p.image,imageNote:'판매처 제품군 대표 사진 · 개별 옵션 사진 아님',hex:p.hex,showColor:p.colorMode!=='neutral',reason:beautyProductReason(p,personalSeason,tone?.id,context),texture:p.texture,amount:p.amount,basis:p.priceNote,url:p.url
+ })):beautyProductCards.filter(p=>p.category===2&&p.temperature===(plan.warm?'warm':'cool')).map(p=>({id:'retail-'+p.id,slot:'glasses' as const,label:'안경',name:p.name,brand:p.brand,product:p.color,image:p.image,imageNote:'판매처 실제 상품 사진',hex:plan.warm?'#BEA880':'#B7B9BD',showColor:true,reason:p.color,texture:'',amount:checkedBeautyPrices[p.id]?.krw??null,basis:checkedBeautyPrices[p.id]?.availability??'판매처 재고 확인',url:p.url}))
+ const activeSlots=category===0?['hairProduct','hairColor']:category===1?['base','brow','lip','blush','eye']:category===2?['glasses']:['accessory']
+ const selectedEntries=Object.entries(choices).filter(([slot,id])=>activeSlots.includes(slot)&&typeof id==='string').map(([slot,id])=>({slot,id,option:[...hairProductOptions,...baseOptions,...browOptions,...hairOptions,...lipOptions,...blushOptions,...eyeOptions,...glassesOptions,...accessoryOptions].find(o=>o.id===id)})).filter(entry=>entry.option)
+
+ return <section className="beauty-recommendations" aria-label="퍼스널컬러별 스타일 추천"><header className="beauty-recommendation-heading"><div><small>{context.reference==='unisex'?'공통 참고 · ':male?'남성 참고 · ':'여성 참고 · '}{untyped?'컬러 미설정 · 공통 참고':`${tone?.label??wearingSeasonLabels[personalSeason]+' 컬러'} 기준`}{wearingSeason?` · ${wearingSeasonLabels[wearingSeason]} 룩`:''}</small><h3>{category===0?'헤어, 컬러와 결을 함께':male&&category===1?'베이스 · 립 · 브로우':category===1&&makeupMode==='base'?'피부 표현과 눈썹 결 정돈':category===2?(plan.warm?'골드·따뜻한 메탈 프레임':'실버 메탈 프레임'):category===3?'코디에 더하는 올리브영 소품':direction}</h3></div><p>{plan.note}</p></header>
+ {!cards.length&&<p>현재 이 컬러와 추천 범위에 맞는 확인된 상품이 없습니다. 맞지 않는 귀걸이로 대신 추천하지 않습니다.</p>}{category===1&&!male&&<div className="beauty-product-modes" role="group" aria-label="메이크업 구성"><button aria-pressed={makeupMode==='colour'} onClick={()=>setMakeupMode('colour')}>립 · 치크 · 아이</button><button aria-pressed={makeupMode==='base'} onClick={()=>setMakeupMode('base')}>베이스 · 브로우</button></div>}<div className="beauty-recommendation-grid" data-count={cards.length}>{cards.map(c=>{const picked=choices[c.slot]===c.id;return <article className={'beauty-recommendation-card'+(picked?' is-selected':'')} key={c.id}><a className="beauty-recommendation-photo" href={c.url} target="_blank" rel="noreferrer"><img src={c.image} alt={c.brand+' '+c.product+' · '+c.imageNote} loading="lazy"/><span>{c.label}</span>{c.brand.includes('올리브영')&&<small className="beauty-image-scope">올리브영 상품 대표 사진</small>}</a><div className="beauty-recommendation-copy"><small>{c.brand}</small><h4>{c.name}</h4><p className="beauty-recommendation-product">{c.showColor&&<span className="beauty-match-swatch" style={{backgroundColor:c.hex}} aria-hidden="true"/>}{c.product}</p><p className="beauty-match-reason">{c.reason}</p><p className="beauty-recommendation-texture">{c.texture}</p><div className="beauty-recommendation-price"><strong>{c.amount===null?'동일 옵션 가격 확인 필요':c.amount.toLocaleString('ko-KR')+'원'}</strong><small>{c.basis}</small></div><footer><button aria-pressed={picked} onClick={()=>onChoose({[c.slot]:picked?null:c.id})}>{picked?'선택됨 · 해제':'이 스타일 선택'}</button><a href={c.url} target="_blank" rel="noreferrer">상품 보기 ↗</a></footer></div></article>})}</div>
+ {page>0&&<button className="beauty-alternatives" onClick={()=>setAlternative({key:candidateKey,page:0})}>우선 추천으로 돌아가기</button>}{category!==2&&cards.length>0&&<button className="beauty-alternatives" disabled={!hasAlternatives} onClick={()=>setAlternative({key:candidateKey,page:page+1})}>{hasAlternatives?'같은 조건의 다음 상품 보기 →':'조건에 맞는 상품을 모두 확인했어요'}</button>}<div className="beauty-recommendation-note"><div className="beauty-selection-summary">{selectedEntries.length?selectedEntries.map(entry=><button key={entry.slot} onClick={()=>onChoose({[entry.slot]:null})}>{entry.option!.name} · 선택 해제 ×</button>):null}{category>=2&&selectedEntries.some(e=>!String(e.id).startsWith('retail-')&&!String(e.id).startsWith('shop-'))&&<small>이전 버전의 색·형태 선택 · 판매 상품 아님</small>}</div><small>퍼스널컬러 → 세부 톤 → 취향·착장 순으로 비교합니다. 케어·베이스 제품은 기능 기준입니다.</small><small>11.24 가격 확인 · 옵션별 가격·재고는 판매처 확인. 색상 매칭은 컬러 가이드입니다.</small></div>
+ </section>
+}

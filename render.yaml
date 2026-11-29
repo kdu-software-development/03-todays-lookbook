@@ -1,0 +1,29 @@
+# Free demo service: local SQLite data is temporary and may reset.
+services:
+  - type: web
+    name: kdu-todays-lookbook
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: LOOKBOOK_HTTPS
+        value: "true"
+      - key: LOOKBOOK_DATA_DIR
+        value: /tmp/lookbook
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: ENABLE_PERSONAL_STYLE
+        value: "true"
+      - key: ENABLE_GEMINI_RECOMMENDATIONS
+        value: "true"
+      - key: GEMINI_REQUEST_LIMIT
+        value: "1000"
+
+
