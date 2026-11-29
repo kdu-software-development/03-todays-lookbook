@@ -177,7 +177,7 @@ def recommend(conditions):
                 reason = 'PRICE_UNVERIFIED'
             elif not price['withinBudget']:
                 reason = 'OVER_BUDGET'
-        if not reason and conditions.get('productMatch') == 'EXACT_STYLE' and price_for(candidate, conditions['budget'])['total'] is None:
+        if not reason and conditions['budget'] != 'any' and conditions.get('productMatch') == 'EXACT_STYLE' and price_for(candidate, conditions['budget'])['total'] is None:
             reason = 'PRICE_UNVERIFIED'
         if reason:
             excluded.append({'candidateId': candidate['id'], 'reason': reason})
@@ -194,7 +194,7 @@ def recommend(conditions):
     ranked.sort(key=lambda row: (-row[0], row[1]))
     if not ranked and conditions.get('strictBudget') and conditions['budget'] != 'any':
         raise InvalidInput('선택한 예산과 조건에 맞고 의류 상품값이 모두 확인된 코디가 없습니다. 예산이나 입을 계절·추천 범위를 조정해 주세요.')
-    if not ranked and conditions.get('productMatch') == 'EXACT_STYLE':
+    if not ranked and conditions['budget'] != 'any' and conditions.get('productMatch') == 'EXACT_STYLE':
         raise InvalidInput('선택한 조건에서 구성 의류의 상품과 가격이 모두 연결된 코디가 없습니다. 입을 계절·추천 범위를 조정해 주세요.')
     if not ranked:
         raise InvalidInput('선택한 제외 조건에 맞는 착장이 없습니다. 참고 범위나 제외 조건을 수정해 주세요.')

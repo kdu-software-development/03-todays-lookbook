@@ -32,7 +32,7 @@ export function catalogOutfits(c:ReportConditions):Outfit[]{
   const priced=c.productMatch==='EXACT_STYLE'&&exactSummary(o.items.map(i=>i.id),c.budget).total!==null
   return {o,priced,score:(priced?10000:0)+8*outfitColorMatch(o,c).score+(o.occasions.includes(c.occasion)?4:0)+style+preference}
  }).sort((a,b)=>b.score-a.score||a.o.id.localeCompare(b.o.id))
- const ranked=rank().filter(row=>c.productMatch!=='EXACT_STYLE'||row.priced)
+ const ranked=rank().filter(row=>c.budget==='any'||c.productMatch!=='EXACT_STYLE'||row.priced)
  if(!ranked.length)throw new Error('확인된 전체 가격으로 선택한 예산·제외 조건을 만족하는 착장이 없습니다. 예산이나 가격 확인 조건을 수정해 주세요.')
  const chosen:typeof ranked=[]
  let remaining=[...ranked]
@@ -43,5 +43,5 @@ export function catalogOutfits(c:ReportConditions):Outfit[]{
   chosen.push(pick)
   remaining=remaining.filter(row=>outfitIdentity(row.o)!==outfitIdentity(pick.o)&&row.o.image.split('#')[0]!==pick.o.image.split('#')[0])
  }
- return chosen.map(({o})=>({candidateId:o.id,contentVersion:o.version,title:o.title,subtitle:c.productMatch==='EXACT_STYLE'?'동일 상품 · 전체 의류 가격 확인':'실제 착장 구성 · 가격 미확인',image:o.image,referenceSource:o.source,referenceCaption:o.title,previewKind:'reference',itemIds:o.items.map(x=>x.id),pieces:o.items.map(x=>({label:x.slot,value:x.name})),colors:o.items.map(x=>x.color),reason:[outfitColorMatch(o,c).reason,o.occasions.includes(c.occasion)?`${c.occasion} 후보로 등록된 착장입니다.`:'선택한 상황의 직접 후보가 부족해 다른 상황의 대안을 제안해요.',c.likedOutfits?.includes(o.id)?'좋아한 착장입니다.':o.styles.includes(c.style)?`선택한 ${c.style} 취향과 연결됩니다.`:'취향을 넓혀보는 대안입니다.',c.excludeSkirt?'스커트를 제외했습니다.':'', c.productMatch==='EXACT_STYLE'?'등록된 구성 의류의 동일 상품과 전체 가격이 연결된 코디입니다.':'사진의 구성 설명이며 확인된 판매 상품과 가격은 아직 연결되지 않았습니다.'].filter(Boolean).join(' ')}))
+ return chosen.map(({o,priced})=>({candidateId:o.id,contentVersion:o.version,title:o.title,subtitle:priced?'동일 상품 · 전체 의류 가격 확인':'실제 착장 구성 · 가격 미확인',image:o.image,referenceSource:o.source,referenceCaption:o.title,previewKind:'reference',itemIds:o.items.map(x=>x.id),pieces:o.items.map(x=>({label:x.slot,value:x.name})),colors:o.items.map(x=>x.color),reason:[outfitColorMatch(o,c).reason,o.occasions.includes(c.occasion)?`${c.occasion} 후보로 등록된 착장입니다.`:'선택한 상황의 직접 후보가 부족해 다른 상황의 대안을 제안해요.',c.likedOutfits?.includes(o.id)?'좋아한 착장입니다.':o.styles.includes(c.style)?`선택한 ${c.style} 취향과 연결됩니다.`:'취향을 넓혀보는 대안입니다.',c.excludeSkirt?'스커트를 제외했습니다.':'', priced?'등록된 구성 의류의 동일 상품과 전체 가격이 연결된 코디입니다.':'사진의 구성 설명이며 확인된 판매 상품과 가격은 아직 연결되지 않았습니다.'].filter(Boolean).join(' ')}))
 }
