@@ -54,7 +54,7 @@ export default function PreferenceScenes({value,onChange,onBack,onRecommend,disa
             </button>
           })}
         </div>
-        {scene==='budget'&&<><p className="question-price-note">원본 판매 페이지에서 동일 품번과 가격을 확인한 의류로 예산을 계산합니다. 미확인 의류가 있으면 예산 이내로 표시하지 않습니다. 색상·사이즈 재고·배송비·뷰티·소품은 별도 확인해 주세요.</p><p className="question-price-note">{prices.any.minimum!==null?`현재 연결된 구매 조합은 ${won(prices.any.minimum)}부터 · ${exactProducts.map(p=>p.checkedAt).sort().at(-1)?.slice(0,10)} 가격 확인`:'판매처 가격을 다시 확인해야 합니다. 예산 제한 없이 스타일 참고는 계속할 수 있어요.'}</p></>}
+        {scene==='budget'&&<><p className="question-price-note">예산은 판매처에서 조사한 당시 표시 가격을 기준으로 계산합니다. 실제 구매 전 현재 가격을 확인해 주세요. 미확인 의류가 있으면 예산 이내로 표시하지 않습니다. 색상·사이즈 재고·배송비·뷰티·소품은 별도 확인해 주세요.</p><p className="question-price-note">{prices.any.minimum!==null?`현재 연결된 구매 조합은 ${won(prices.any.minimum)}부터 · ${exactProducts.map(p=>p.checkedAt).sort().at(-1)?.slice(0,10)} 가격 확인`:'판매처 가격을 다시 확인해야 합니다. 예산 제한 없이 스타일 참고는 계속할 수 있어요.'}</p></>}
 
       </>}
       <p className="question-confirmation" role="status">{busy?(scene==='taste'?'취향을 골랐어요.':scene==='wearingSeason'?`${wearingSeasonLabels[value.wearingSeason??'spring']}에 입을 룩을 골랐어요.`:scene==='occasion'?`${value.occasion}, 선택했어요.`:`${budgets[value.budget]}, 선택했어요.`):''}</p>
