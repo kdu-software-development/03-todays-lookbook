@@ -22,6 +22,5 @@ export const koreanObservations=Object.fromEntries(rows.map(row=>[row.id,{fit:{v
 export function koreanOutfitCredit(id:string){const row=rows.find(r=>r.id===id);return row?colorDemoCases[row.photo]:undefined}
 export function koreanColorReferences(tone:ToneId|undefined,season:string,reference:'man'|'woman'|'unisex'='unisex',excludeImage?:string){
  const pair=season==='spring'?['kr-edit-natural','kr-edit-soft']:season==='summer'?['kr-edit-casual','kr-edit-check']:season==='autumn'?['kr-edit-natural','kr-edit-vintage']:['kr-edit-clean','kr-edit-check']
- const ids=reference==='man'?[pair[0]]:reference==='woman'?[pair[1]]:pair
- return ids.map(id=>tasteEditorialCatalog.find(c=>c.id===id)!).filter(c=>c.image!==excludeImage).map(candidate=>({image:candidate.image,title:candidate.title,source:candidate.source,person:'29CM 화보',position:'50% 50%',note:'실제 의류 조합 · 업로드한 인물의 착용 결과가 아닙니다.',pieces:candidate.items.map(item=>({name:item.name,hex:item.color.hex})),usage:tone?`${tones[tone].label} 팔레트의 활용 참고입니다. 사진에 팔레트의 모든 색이 들어 있는 것은 아닙니다.`:'사진 속 의류 조합 참고 · 인물의 컬러 진단이 아닙니다.'}))
+ return tasteEditorialCatalog.filter(c=>pair.includes(c.id)&&c.image!==excludeImage&&(reference==='unisex'||c.gender===reference)).map(candidate=>({image:candidate.image,title:candidate.title,source:candidate.source,person:'29CM 화보',position:'50% 50%',note:'실제 의류 조합 · 업로드한 인물의 착용 결과가 아닙니다.',pieces:candidate.items.map(item=>({name:item.name,hex:item.color.hex})),usage:tone?`${tones[tone].label} 팔레트의 활용 참고입니다. 사진에 팔레트의 모든 색이 들어 있는 것은 아닙니다.`:'사진 속 의류 조합 참고 · 인물의 컬러 진단이 아닙니다.'}))
 }
